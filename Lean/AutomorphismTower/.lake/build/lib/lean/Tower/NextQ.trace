@@ -1,0 +1,32 @@
+{"synthetic": false,
+ "outputs":
+ {"o": ["17336273185060178628"],
+  "i": "16652128617022830937",
+  "c": "11276578582646080060"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean c:\\Users\\admin\\.elan\\toolchains\\leanprover--lean4---v4.24.0\\bin\\lean.exe C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\Tower\\NextQ.lean -o C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean\\Tower\\NextQ.olean -i C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean\\Tower\\NextQ.ilean -c C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\ir\\Tower\\NextQ.c --setup C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\ir\\Tower\\NextQ.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Tower.NextQ:deps",
+   [["deps",
+     [["automorphismTower/Tower:extraDep",
+       [["@automorphismTower:extraDep", "1723"]]],
+      ["imports",
+       [["Tower.Next transitive imports (legacy)", "629714020656348984"],
+        ["Tower.Next:importAllArts", "11150783660092624707"],
+        ["Tower.CoordinateChange transitive imports (legacy)",
+         "1788702801579585584"],
+        ["Tower.CoordinateChange:importAllArts", "12818359762732567513"]]]]],
+    ["libs",
+     [["import dynlibs", "1723"],
+      ["package external libraries", "1723"],
+      ["module dynlibs", "1723"],
+      ["module plugins", "1723"]]]]],
+  ["Lean 4.24.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+   "1165570713881806064"],
+  ["C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\Tower\\NextQ.lean",
+   "12239739670337257587"],
+  ["options", "1723"],
+  ["Module.leanArgs: #[]", "1723"]],
+ "depHash": "9643079954028701279"}

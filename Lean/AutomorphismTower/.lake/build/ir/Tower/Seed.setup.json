@@ -1,0 +1,8 @@
+{"plugins": [],
+ "options": {},
+ "name": "Tower.Seed",
+ "isModule": false,
+ "importArts":
+ {"Tower.Core":
+  ["C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean\\Tower\\Core.olean"]},
+ "dynlibs": []}

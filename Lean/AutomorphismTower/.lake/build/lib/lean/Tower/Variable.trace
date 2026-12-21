@@ -1,0 +1,32 @@
+{"synthetic": false,
+ "outputs":
+ {"o": ["17326543916128726498"],
+  "i": "7916897252844498474",
+  "c": "954634074925555293"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean c:\\Users\\admin\\.elan\\toolchains\\leanprover--lean4---v4.24.0\\bin\\lean.exe C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\Tower\\Variable.lean -o C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean\\Tower\\Variable.olean -i C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean\\Tower\\Variable.ilean -c C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\ir\\Tower\\Variable.c --setup C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\ir\\Tower\\Variable.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Tower.Variable:deps",
+   [["deps",
+     [["automorphismTower/Tower:extraDep",
+       [["@automorphismTower:extraDep", "1723"]]],
+      ["imports",
+       [["Tower.CohomBridge transitive imports (legacy)",
+         "4652706633525278030"],
+        ["Tower.CohomBridge:importAllArts", "10053778727511293025"],
+        ["Tower.Exhaustion transitive imports (legacy)", "8676965304504176914"],
+        ["Tower.Exhaustion:importAllArts", "17337797045161356461"]]]]],
+    ["libs",
+     [["import dynlibs", "1723"],
+      ["package external libraries", "1723"],
+      ["module dynlibs", "1723"],
+      ["module plugins", "1723"]]]]],
+  ["Lean 4.24.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+   "1165570713881806064"],
+  ["C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\Tower\\Variable.lean",
+   "11449403428614093011"],
+  ["options", "1723"],
+  ["Module.leanArgs: #[]", "1723"]],
+ "depHash": "15199890977629818594"}

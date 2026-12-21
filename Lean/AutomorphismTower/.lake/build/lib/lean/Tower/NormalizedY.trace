@@ -1,0 +1,29 @@
+{"synthetic": false,
+ "outputs":
+ {"o": ["5045818544369655992"],
+  "i": "8099639391153457072",
+  "c": "6532618429997771072"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean c:\\Users\\admin\\.elan\\toolchains\\leanprover--lean4---v4.24.0\\bin\\lean.exe C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\Tower\\NormalizedY.lean -o C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean\\Tower\\NormalizedY.olean -i C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean\\Tower\\NormalizedY.ilean -c C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\ir\\Tower\\NormalizedY.c --setup C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\ir\\Tower\\NormalizedY.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Tower.NormalizedY:deps",
+   [["deps",
+     [["automorphismTower/Tower:extraDep",
+       [["@automorphismTower:extraDep", "1723"]]],
+      ["imports",
+       [["Tower.Auxiliary transitive imports (legacy)", "13729398883285342006"],
+        ["Tower.Auxiliary:importAllArts", "11116999069859176766"]]]]],
+    ["libs",
+     [["import dynlibs", "1723"],
+      ["package external libraries", "1723"],
+      ["module dynlibs", "1723"],
+      ["module plugins", "1723"]]]]],
+  ["Lean 4.24.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+   "1165570713881806064"],
+  ["C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\Tower\\NormalizedY.lean",
+   "17240587898454031439"],
+  ["options", "1723"],
+  ["Module.leanArgs: #[]", "1723"]],
+ "depHash": "7904103596381972376"}

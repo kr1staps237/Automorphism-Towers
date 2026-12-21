@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# Draft. Fill in the four TODOs before publishing.
+version: "v0.4"
+
+project:
+  name: "A finite group with divergent automorphism tower"
+  description: >-
+    A finite metabelian group of order 9,461,760 whose iterated automorphism
+    groups have orders tending to infinity.
+  authors: []  # TODO List the Lean authors, e.g. ["First Last", "Another Name"].
+  license: ""  # TODO Give the actual license for the Lean code.
+
+sources:
+  - title: "A finite group with divergent automorphism tower"
+    type: article
+    id: "paper/Divergence.pdf"
+    relationship: formalizes
+
+status:
+  main_results:
+    - declaration: "Tower.Proof.divergence"
+      file: "Tower/Divergence.lean"
+
+automation:
+  methods:
+    - method: ""  # TODO Choose manual, copilot, agent, autonomous, or other.
+    # Add another entry for each additional method used in the formalization.
+
+review:
+  status: ""  # TODO E.g. unchecked, agent-reviewed, self-assessed, peer-reviewed, author-verified.

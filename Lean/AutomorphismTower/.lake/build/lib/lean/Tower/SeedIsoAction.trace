@@ -1,0 +1,30 @@
+{"synthetic": false,
+ "outputs":
+ {"o": ["1170261322481653729"],
+  "i": "15960292621248783358",
+  "c": "8182991146570567393"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\packages\\mathlib\\.lake\\build\\lib\\lean;C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean c:\\Users\\admin\\.elan\\toolchains\\leanprover--lean4---v4.24.0\\bin\\lean.exe C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\Tower\\SeedIsoAction.lean -o C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean\\Tower\\SeedIsoAction.olean -i C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\lib\\lean\\Tower\\SeedIsoAction.ilean -c C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\ir\\Tower\\SeedIsoAction.c --setup C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\.lake\\build\\ir\\Tower\\SeedIsoAction.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Tower.SeedIsoAction:deps",
+   [["deps",
+     [["automorphismTower/Tower:extraDep",
+       [["@automorphismTower:extraDep", "1723"]]],
+      ["imports",
+       [["Tower.SeedIsoData transitive imports (legacy)",
+         "5724158446661971242"],
+        ["Tower.SeedIsoData:importAllArts", "6628833415502364154"]]]]],
+    ["libs",
+     [["import dynlibs", "1723"],
+      ["package external libraries", "1723"],
+      ["module dynlibs", "1723"],
+      ["module plugins", "1723"]]]]],
+  ["Lean 4.24.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b",
+   "1165570713881806064"],
+  ["C:\\Users\\admin\\Documents\\GitHub\\Automorphism-Towers\\Lean\\AutomorphismTower\\Tower\\SeedIsoAction.lean",
+   "4884183963577771830"],
+  ["options", "1723"],
+  ["Module.leanArgs: #[]", "1723"]],
+ "depHash": "16972587210768099617"}

@@ -1,0 +1,46 @@
+Python checks
+
+Verified the seed as an isomorphism of marked groups.
+Verified the stabilizer, direct factors, shears and action on D.
+The following rows evaluate the proved recurrence.
+ m   center rank   bit length   order (if at most 150 bits)
+ 0         5           24       9461760
+ 1         5           72       3072229002052632576000
+ 2         6          119       532027362974235358996049134878720000
+ 3         6          183       
+ 4         7          254       
+ 5         8          350       
+ 6         9          476       
+ 7        10          636       
+ 8        11          835       
+ 9        12         1075       
+10        13         1361       
+11        14         1697       
+12        15         2087       
+13        16         2536       
+14        17         3046       
+15        18         3622       
+16        19         4268       
+
+GAP 4.14.0 kernel and first iterate
+
+pass   order and center of P
+pass   order and center of G0
+pass   metabelian G0
+pass   automorphism order for C2^4 x P
+pass   full automorphism order for G0
+G1 order = 3072229002052632576000
+pass   center order for G1
+
+GAP 4.14.0 inputs to Lemma 6
+
+pass   Gamma and translations
+pass   split extension
+pass   action on B
+pass   kernel, center of kernel, center of Gamma
+pass   relation matrix has nullity seven
+pass   all seven basis lifts are graphs vanishing on ZM
+pass   stabilizer in Aut(Gamma)
+pass   at this step the stabilizer is all of Aut(Gamma)
+Lemma 6 gives the variable automorphism order 915189090356915129548800
+pass   resulting order of G2

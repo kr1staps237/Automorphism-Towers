@@ -1,0 +1,5239 @@
+// Lean compiler output
+// Module: Tower.Start
+// Imports: Init Tower.StartBase
+#include <lean/lean.h>
+#if defined(__clang__)
+#pragma clang diagnostic ignored "-Wunused-parameter"
+#pragma clang diagnostic ignored "-Wunused-label"
+#elif defined(__GNUC__) && !defined(__CLANG__)
+#pragma GCC diagnostic ignored "-Wunused-parameter"
+#pragma GCC diagnostic ignored "-Wunused-label"
+#pragma GCC diagnostic ignored "-Wunused-but-set-variable"
+#endif
+#ifdef __cplusplus
+extern "C" {
+#endif
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___lam__2(lean_object*, lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__16;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__63;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__24;
+lean_object* l_Std_Tactic_BVDecide_BVExpr_var___override(lean_object*, lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__18;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__32;
+lean_object* l_NonUnitalNonAssocSemiring_toDistrib___redArg(lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__30;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__57;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__60;
+LEAN_EXPORT lean_object* l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__45;
+lean_object* l_Tower_Start_lift___lam__0(lean_object*);
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0(lean_object*, lean_object*, lean_object*, lean_object*);
+lean_object* l_Std_Tactic_BVDecide_BVExpr_bin___override(lean_object*, lean_object*, uint8_t, lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__75;
+LEAN_EXPORT lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__11;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__22;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__87;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__19;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__67;
+lean_object* l_Std_Tactic_BVDecide_BVExpr_extract___override(lean_object*, lean_object*, lean_object*, lean_object*);
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__33;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__55;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__76;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__39;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__69;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__66;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__73;
+lean_object* l_ZMod_commRing(lean_object*);
+lean_object* l_Std_Tactic_BVDecide_BVExpr_un___override(lean_object*, lean_object*, lean_object*);
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__62;
+LEAN_EXPORT uint8_t l_Tower_Start_odd__orbit___reflection__def__1__1;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__9;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__7;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__26;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__37;
+static lean_object* l_Tower_Start_twist___closed__0;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__77;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__83;
+LEAN_EXPORT lean_object* l_MonoidHom_comp___at___Tower_Start_embedX_spec__1(lean_object*, lean_object*);
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__72;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__23;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__43;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__10;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__30;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__83;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__36;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__23;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__42;
+LEAN_EXPORT lean_object* l_MulEquiv_symm___at___Tower_diagonal___at___Tower_Start_data_spec__0_spec__0(lean_object*, lean_object*);
+LEAN_EXPORT lean_object* l_Tower_Start_parity__iff___expr__def__1__1;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__8;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__24;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__2;
+lean_object* l_Tower_Start_C___lam__0(lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__46;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__34;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__65;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__39;
+LEAN_EXPORT lean_object* l_Tower_Start_x___lam__0(lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__59;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__35;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__10;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__26;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__46;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__25;
+LEAN_EXPORT lean_object* l_Tower_Start_input;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__47;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__31;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__55;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__31;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__35;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__52;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__64;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__19;
+LEAN_EXPORT lean_object* l_Tower_Start_parity__mul___cert__def__1__1;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__73;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__58;
+static lean_object* l_Tower_Start_x___lam__0___closed__3;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__76;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__21;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__20;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__11;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__37;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__86;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__65;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__49;
+LEAN_EXPORT lean_object* l_MulEquiv_toMonoidHom___at___Tower_Start_embedX_spec__0(lean_object*);
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__33;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__59;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__25;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__72;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__15;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__11;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__26;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__53;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__41;
+LEAN_EXPORT uint8_t l___private_Tower_Start_0__Tower_Start_act__z___reflection__def__1__1;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__66;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__6;
+static lean_object* l_Tower_Start_x___lam__0___closed__0;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__0;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__54;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__5;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__16;
+static lean_object* l_Tower_Start_twist___lam__0___closed__0;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__88;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__55;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__43;
+lean_object* l_CommRing_toNonUnitalCommRing___redArg(lean_object*);
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__59;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__39;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__57;
+static lean_object* l_Tower_Start_x___lam__0___closed__2;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__37;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__1;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__23;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__17;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__63;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__57;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__31;
+lean_object* l_NonUnitalNonAssocCommRing_toNonUnitalNonAssocCommSemiring___redArg(lean_object*);
+uint8_t l_Std_Tactic_BVDecide_Reflect_verifyBVExpr(lean_object*, lean_object*);
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__15;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__56;
+LEAN_EXPORT lean_object* l_Tower_Start_i___lam__0(lean_object*);
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__48;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__38;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__46;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__24;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__28;
+LEAN_EXPORT lean_object* l_MulEquiv_toMonoidHom___at___Tower_Start_embedX_spec__0___boxed(lean_object*);
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__58;
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___boxed(lean_object*, lean_object*, lean_object*, lean_object*);
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__51;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__40;
+LEAN_EXPORT lean_object* l_MonoidHom_comp___at___Tower_Start_embedX_spec__1___lam__0(lean_object*, lean_object*, lean_object*);
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__64;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__8;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__22;
+lean_object* l_BitVec_ofNat(lean_object*, lean_object*);
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__13;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__14;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__51;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__17;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__15;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__4;
+static lean_object* l_Tower_Start_parity__mul___cert__def__1__1___closed__0;
+static lean_object* l_Tower_Start_x___closed__1;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__18;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__61;
+lean_object* l_NonUnitalNonAssocSemiring_toMulZeroClass___redArg(lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__80;
+static uint8_t l_Tower_Start_odd__orbit___reflection__def__1__1___closed__0;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__78;
+LEAN_EXPORT uint8_t l_Tower_Start_parity(lean_object*);
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__75;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__50;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__20;
+extern lean_object* l_Tower_PGroup_autEquiv;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__44;
+LEAN_EXPORT lean_object* l_MulEquiv_symm___at___Tower_diagonal___at___Tower_Start_data_spec__0_spec__0___redArg(lean_object*);
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__7;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__52;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__3;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__41;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__29;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__27;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__54;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__19;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__81;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__12;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__85;
+lean_object* l_Tower_Seed_mul(lean_object*, lean_object*);
+LEAN_EXPORT lean_object* l_MulEquiv_symm___at___Tower_diagonal___at___Tower_Start_data_spec__0_spec__0___boxed(lean_object*, lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__50;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__32;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__43;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__2;
+LEAN_EXPORT uint8_t l_Tower_Start_parity__mul___reflection__def__1__1;
+LEAN_EXPORT lean_object* l_Tower_Start_data;
+static uint8_t l_Tower_Start_parity__iff___reflection__def__1__1___closed__0;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__40;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1___closed__0;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__17;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__12;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__42;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__14;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__58;
+lean_object* l_Equiv_symm___redArg(lean_object*);
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__53;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__53;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__25;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__5;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__62;
+static lean_object* l_Tower_Start_x___closed__0;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__27;
+static uint8_t l_Tower_Start_parity__mul___reflection__def__1__1___closed__0;
+static lean_object* l_Tower_Start_data___closed__0;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__81;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__30;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__25;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__30;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__18;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__90;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__54;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__18;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__68;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__60;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__32;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__13;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__85;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__39;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__49;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__28;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__28;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__74;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__45;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__36;
+LEAN_EXPORT lean_object* l_Tower_Start_embedX;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__69;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__28;
+static uint8_t l___private_Tower_Start_0__Tower_Start_act__z___reflection__def__1__1___closed__0;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__64;
+uint8_t l_Nat_testBit(lean_object*, lean_object*);
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__84;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__51;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__33;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__80;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__82;
+static lean_object* l_Tower_Start_odd__orbit___cert__def__1__1___closed__0;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__40;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__66;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__67;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__26;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__16;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__56;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__8;
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___lam__0(lean_object*, lean_object*, lean_object*, lean_object*);
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__38;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__20;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__70;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__61;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__6;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__20;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__63;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__21;
+LEAN_EXPORT lean_object* l_Tower_Start_twist___lam__0(lean_object*, lean_object*, lean_object*, lean_object*);
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__9;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__89;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__68;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__3;
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg(lean_object*, lean_object*);
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__21;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__52;
+lean_object* l_Multiplicative_toAdd(lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__33;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__5;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__60;
+lean_object* l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(lean_object*, lean_object*, lean_object*, lean_object*, lean_object*);
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__14;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__49;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__16;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__21;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__67;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__68;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__77;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__79;
+lean_object* l_Multiplicative_ofAdd(lean_object*);
+static lean_object* l_Tower_Start_x___lam__0___closed__1;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__10;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__37;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__34;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__74;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__7;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__78;
+static lean_object* l_Tower_Start_embedX___closed__0;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__45;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__35;
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___boxed(lean_object*, lean_object*);
+LEAN_EXPORT lean_object* l_Tower_Start_odd__orbit___expr__def__1__1;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__44;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__27;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__47;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__62;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__6;
+LEAN_EXPORT lean_object* l_Tower_Start_i;
+LEAN_EXPORT lean_object* l_Tower_Start_x;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__5;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__38;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__22;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__29;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__9;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__6;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__69;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__38;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__56;
+LEAN_EXPORT lean_object* l_Tower_Start_twist(lean_object*, lean_object*);
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__47;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__1;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__91;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__82;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__13;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__44;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__10;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__71;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__1;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__84;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+LEAN_EXPORT lean_object* l_Tower_Start_x___lam__0___boxed(lean_object*);
+static lean_object* l_Tower_Start_parity__iff___cert__def__1__1___closed__0;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__2;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__4;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__12;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__11;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__70;
+lean_object* l_Std_Tactic_BVDecide_BVExpr_const___override(lean_object*, lean_object*);
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__34;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__19;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__70;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__42;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__15;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__36;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__79;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__41;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__29;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__0;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__23;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__27;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__48;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__0;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__36;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__3;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__13;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__8;
+LEAN_EXPORT uint8_t l_Tower_Start_parity__iff___reflection__def__1__1;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__22;
+LEAN_EXPORT lean_object* l_Tower_Start_parity___boxed(lean_object*);
+LEAN_EXPORT lean_object* l_Tower_Start_odd__orbit___cert__def__1__1;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__48;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__50;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__9;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__4;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__32;
+LEAN_EXPORT lean_object* l_Tower_Start_parity__mul___expr__def__1__1;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__2;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__7;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__61;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__4;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__29;
+LEAN_EXPORT lean_object* l_Tower_Start_parity__iff___cert__def__1__1;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__65;
+static lean_object* l_Tower_Start_odd__orbit___expr__def__1__1___closed__24;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__31;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__1;
+static lean_object* l_Tower_Start_parity__iff___expr__def__1__1___closed__35;
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___lam__1(lean_object*, lean_object*, lean_object*, lean_object*);
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__34;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__0;
+static lean_object* l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__71;
+static lean_object* l_Tower_Start_parity__mul___expr__def__1__1___closed__14;
+LEAN_EXPORT uint8_t l_Tower_Start_parity(lean_object* x_1) {
+_start:
+{
+lean_object* x_2; lean_object* x_3; uint8_t x_4; 
+x_2 = lean_ctor_get(x_1, 1);
+x_3 = lean_unsigned_to_nat(3u);
+x_4 = l_Nat_testBit(x_2, x_3);
+return x_4;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_Start_parity___boxed(lean_object* x_1) {
+_start:
+{
+uint8_t x_2; lean_object* x_3; 
+x_2 = l_Tower_Start_parity(x_1);
+lean_dec_ref(x_1);
+x_3 = lean_box(x_2);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_x___lam__0___closed__0() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = lean_unsigned_to_nat(2u);
+x_2 = l_ZMod_commRing(x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_x___lam__0___closed__1() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_x___lam__0___closed__0;
+x_2 = l_CommRing_toNonUnitalCommRing___redArg(x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_x___lam__0___closed__2() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_x___lam__0___closed__1;
+x_2 = l_NonUnitalNonAssocCommRing_toNonUnitalNonAssocCommSemiring___redArg(x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_x___lam__0___closed__3() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_x___lam__0___closed__2;
+x_2 = l_NonUnitalNonAssocSemiring_toMulZeroClass___redArg(x_1);
+return x_2;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_Start_x___lam__0(lean_object* x_1) {
+_start:
+{
+lean_object* x_2; lean_object* x_3; 
+x_2 = l_Tower_Start_x___lam__0___closed__3;
+x_3 = lean_ctor_get(x_2, 1);
+lean_inc(x_3);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_x___closed__0() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Multiplicative_ofAdd(lean_box(0));
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_x___closed__1() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(8u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_x() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; 
+x_1 = l_Tower_Start_x___closed__0;
+x_2 = !lean_is_exclusive(x_1);
+if (x_2 == 0)
+{
+lean_object* x_3; lean_object* x_4; lean_object* x_5; lean_object* x_6; lean_object* x_7; 
+x_3 = lean_ctor_get(x_1, 0);
+x_4 = lean_ctor_get(x_1, 1);
+lean_dec(x_4);
+x_5 = lean_alloc_closure((void*)(l_Tower_Start_x___lam__0___boxed), 1, 0);
+x_6 = lean_apply_1(x_3, x_5);
+x_7 = l_Tower_Start_x___closed__1;
+lean_ctor_set(x_1, 1, x_7);
+lean_ctor_set(x_1, 0, x_6);
+return x_1;
+}
+else
+{
+lean_object* x_8; lean_object* x_9; lean_object* x_10; lean_object* x_11; lean_object* x_12; 
+x_8 = lean_ctor_get(x_1, 0);
+lean_inc(x_8);
+lean_dec(x_1);
+x_9 = lean_alloc_closure((void*)(l_Tower_Start_x___lam__0___boxed), 1, 0);
+x_10 = lean_apply_1(x_8, x_9);
+x_11 = l_Tower_Start_x___closed__1;
+x_12 = lean_alloc_ctor(0, 2, 0);
+lean_ctor_set(x_12, 0, x_10);
+lean_ctor_set(x_12, 1, x_11);
+return x_12;
+}
+}
+}
+LEAN_EXPORT lean_object* l_Tower_Start_x___lam__0___boxed(lean_object* x_1) {
+_start:
+{
+lean_object* x_2; 
+x_2 = l_Tower_Start_x___lam__0(x_1);
+lean_dec(x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(0u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__1() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__0;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(3u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__2() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = lean_unsigned_to_nat(1u);
+x_2 = l_BitVec_ofNat(x_1, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__3() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__2;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__4() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__1;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__5() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__4;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__6() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__5;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__7() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(3u);
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__8() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__7;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__9() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__8;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__10() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__9;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__6;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__11() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(0u);
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__12() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__11;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__13() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__7;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__14() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__13;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__15() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__14;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__5;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__16() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__15;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__10;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__17() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(1u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__18() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(3u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__19() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__7;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__18;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__20() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__19;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__21() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__20;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__22() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(2u);
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__23() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__22;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__24() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__23;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__25() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__24;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__21;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__26() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__25;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__16;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__27() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__22;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__28() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__27;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__29() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__28;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__20;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__30() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__29;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__26;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__31() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(24u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__32() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__31;
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__33() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__32;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__34() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__33;
+x_2 = 3;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__35() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__34;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(3u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__36() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__22;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__35;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__37() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__36;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__38() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__37;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__39() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__38;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__30;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___expr__def__1__1() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__39;
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___cert__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; 
+x_1 = lean_mk_string_unchecked("61 23 0 1 2 0\n62 -36 0 1 3 0\n63 34 35 0 62 7 0\n64 21 0 61 23 0\n65 -22 0 61 24 0\n66 18 19 0 65 28 0\n67 10 0 64 29 0\n68 -20 0 64 30 0\n69 -18 -19 0 68 34 0\n70 -8 0 67 48 0\n71 -9 0 67 49 0\n72 5 -7 0 71 53 0\n73 -5 7 0 70 56 0\n74 -14 26 18 0 18 41 16 39 20 43 73 0\n75 26 18 0 74 21 44 16 39 17 40 72 0\n76 -19 0 11 69 63 9 75 0\n77 -35 0 76 8 0\n78 18 0 76 66 0\n79 34 0 77 63 0\n80 -16 0 78 37 0\n81 -17 0 78 38 0\n82 26 0 79 12 0\n83 -24 0 82 14 0\n84 -25 0 82 15 0\n85 14 0 81 84 42 19 73 0\n86 7 0 85 80 45 0\n87 -5 0 85 83 22 0\n88 0 87 86 72 0\n", 531, 531);
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__mul___cert__def__1__1() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Tower_Start_parity__mul___cert__def__1__1___closed__0;
+return x_1;
+}
+}
+static uint8_t _init_l_Tower_Start_parity__mul___reflection__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; 
+x_1 = l_Tower_Start_parity__mul___cert__def__1__1___closed__0;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1;
+x_3 = l_Std_Tactic_BVDecide_Reflect_verifyBVExpr(x_2, x_1);
+return x_3;
+}
+}
+static uint8_t _init_l_Tower_Start_parity__mul___reflection__def__1__1() {
+_start:
+{
+uint8_t x_1; 
+x_1 = l_Tower_Start_parity__mul___reflection__def__1__1___closed__0;
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(3u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__1() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(7u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__2() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__1;
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__3() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__2;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__4() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__0;
+x_2 = lean_unsigned_to_nat(4u);
+x_3 = lean_unsigned_to_nat(1u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__5() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(3u);
+x_2 = lean_unsigned_to_nat(4u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__6() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__5;
+x_2 = lean_unsigned_to_nat(4u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__7() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__6;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__4;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__8() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; lean_object* x_6; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__7;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = lean_unsigned_to_nat(1u);
+x_6 = l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(x_5, x_4, x_3, x_2, x_1);
+return x_6;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__9() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__8;
+x_2 = 2;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__3;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__10() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__9;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__11() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__10;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__12() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__11;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__6;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__13() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__14() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__13;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__15() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__14;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__5;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__16() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__15;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__12;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__17() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = lean_unsigned_to_nat(4u);
+x_2 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_1, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__18() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__8;
+x_2 = lean_unsigned_to_nat(4u);
+x_3 = lean_unsigned_to_nat(1u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__19() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__18;
+x_2 = 2;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__7;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__20() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__19;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__17;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__21() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__20;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__22() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__21;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__6;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__23() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__22;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__16;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__24() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__7;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__17;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__25() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__24;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__26() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__25;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__5;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__27() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__26;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__23;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__28() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__0;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(4u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__29() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__28;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__30() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__29;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__31() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__30;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__32() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(2u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__33() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__2;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__34() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__6;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__17;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__35() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; lean_object* x_6; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__34;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = lean_unsigned_to_nat(1u);
+x_6 = l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(x_5, x_4, x_3, x_2, x_1);
+return x_6;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__36() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__35;
+x_2 = 2;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__33;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__37() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__2;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__36;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__38() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__35;
+x_2 = lean_unsigned_to_nat(4u);
+x_3 = lean_unsigned_to_nat(1u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__39() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__38;
+x_2 = 2;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__34;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__40() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__6;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__39;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__41() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; lean_object* x_6; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__40;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = lean_unsigned_to_nat(1u);
+x_6 = l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(x_5, x_4, x_3, x_2, x_1);
+return x_6;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__42() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__41;
+x_2 = 2;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__37;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__43() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__42;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__32;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__44() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__43;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__45() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__44;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__31;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__46() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__45;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__27;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__47() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__0;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__32;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__48() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__47;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__49() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__48;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__30;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__50() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__49;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__46;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__51() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__32;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__3;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__52() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__51;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__53() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__32;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__54() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__53;
+x_2 = 3;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__55() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__32;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__54;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__56() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(0u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__57() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__56;
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__58() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__57;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__55;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__59() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__58;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__60() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__59;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__52;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__61() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__60;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__62() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__32;
+x_2 = 2;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__3;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__63() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__62;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__64() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__55;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__65() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__64;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__63;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__66() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(30u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__67() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__66;
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__68() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__67;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__65;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__69() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__68;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__70() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__69;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__71() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__70;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__61;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__72() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__71;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__73() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = lean_unsigned_to_nat(1u);
+x_2 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_1, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__74() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__73;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__75() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__74;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__76() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__75;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__72;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__77() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__76;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__50;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__78() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__73;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__79() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__78;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__80() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__79;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__71;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__81() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__80;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__77;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__82() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__73;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__1;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__83() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__82;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__84() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__83;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__85() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__84;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__81;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___expr__def__1__1() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__85;
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___cert__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; 
+x_1 = lean_mk_string_unchecked("450 153 0 1 2 0\n451 -156 0 1 3 0\n452 154 155 0 451 7 0\n453 151 0 450 14 0\n454 -152 0 450 15 0\n455 148 -149 0 454 19 0\n456 119 0 453 20 0\n457 -150 0 453 21 0\n458 -148 149 0 457 25 0\n459 101 0 456 115 0\n460 -118 0 456 116 0\n461 6 117 0 460 120 0\n462 66 0 459 169 0\n463 -100 0 459 170 0\n464 -6 99 0 463 174 0\n465 58 0 462 271 0\n466 -65 0 462 272 0\n467 5 64 0 466 276 0\n468 43 0 465 295 0\n469 -42 0 468 337 0\n470 5 41 0 469 341 0\n471 -71 11 0 175 168 464 160 461 121 0\n472 -67 122 102 32 0 104 150 99 371 100 0\n473 122 103 102 33 32 0 472 101 147 99 368 103 0\n474 -68 125 105 35 0 95 141 90 362 91 0\n475 125 106 105 36 35 0 474 92 138 90 359 94 0\n476 -69 128 93 24 0 113 262 108 439 109 0\n477 -116 131 36 35 33 32 25 24 10 0 124 125 151 127 128 159 254 255 130 131 81 142 143 133 134 473 475 87 84 476 110 259 108 436 112 0\n478 128 94 93 25 24 0 476 110 259 108 436 112 0\n479 68 138 123 0 96 48 0\n480 -139 124 123 0 43 44 479 93 51 0\n481 102 104 136 122 32 0 144 472 145 59 371 54 55 0\n482 -102 136 33 0 148 149 368 56 58 54 0\n483 -125 144 129 33 32 0 88 89 87 480 42 482 473 481 143 0\n484 -124 139 0 91 92 49 47 45 0\n485 139 125 0 484 90 94 95 46 50 45 0\n486 -123 75 84 91 36 0 94 95 359 192 208 198 207 200 0\n487 69 126 129 91 90 145 36 35 33 32 51 0 114 318 66 202 212 62 39 483 485 44 486 90 479 91 195 362 197 210 201 206 0\n488 123 125 -45 90 35 0 209 485 44 90 479 91 195 362 196 211 204 207 0\n489 -149 0 12 455 452 28 29 8 75 467 470 278 342 343 281 345 346 283 348 349 310 311 431 432 351 352 363 364 354 355 471 78 72 33 477 122 461 464 176 178 179 81 36 181 182 254 255 185 187 188 478 84 106 107 487 111 315 69 199 61 39 483 488 94 95 359 192 213 198 205 203 0\n490 -155 0 489 9 0\n491 -148 0 489 458 0\n492 154 0 490 452 0\n493 5 0 492 11 0\n494 -143 0 493 70 0\n495 -133 0 493 73 0\n496 -147 0 494 31 0\n497 0 495 496 491 30 0\n", 1828, 1828);
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_parity__iff___cert__def__1__1() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Tower_Start_parity__iff___cert__def__1__1___closed__0;
+return x_1;
+}
+}
+static uint8_t _init_l_Tower_Start_parity__iff___reflection__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; 
+x_1 = l_Tower_Start_parity__iff___cert__def__1__1___closed__0;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1;
+x_3 = l_Std_Tactic_BVDecide_Reflect_verifyBVExpr(x_2, x_1);
+return x_3;
+}
+}
+static uint8_t _init_l_Tower_Start_parity__iff___reflection__def__1__1() {
+_start:
+{
+uint8_t x_1; 
+x_1 = l_Tower_Start_parity__iff___reflection__def__1__1___closed__0;
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_twist___lam__0___closed__0() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_x___lam__0___closed__2;
+x_2 = l_NonUnitalNonAssocSemiring_toDistrib___redArg(x_1);
+return x_2;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_Start_twist___lam__0(lean_object* x_1, lean_object* x_2, lean_object* x_3, lean_object* x_4) {
+_start:
+{
+lean_object* x_5; lean_object* x_6; lean_object* x_7; lean_object* x_8; lean_object* x_9; 
+x_5 = l_Tower_Start_twist___lam__0___closed__0;
+x_6 = lean_ctor_get(x_5, 1);
+lean_inc(x_6);
+lean_inc(x_1);
+lean_inc(x_4);
+x_7 = lean_apply_2(x_1, x_2, x_4);
+x_8 = lean_apply_2(x_1, x_3, x_4);
+x_9 = lean_apply_2(x_6, x_7, x_8);
+return x_9;
+}
+}
+static lean_object* _init_l_Tower_Start_twist___closed__0() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Multiplicative_toAdd(lean_box(0));
+return x_1;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_Start_twist(lean_object* x_1, lean_object* x_2) {
+_start:
+{
+uint8_t x_3; 
+x_3 = l_Tower_Start_parity(x_2);
+if (x_3 == 0)
+{
+lean_dec_ref(x_1);
+return x_2;
+}
+else
+{
+lean_object* x_4; lean_object* x_5; lean_object* x_6; uint8_t x_7; 
+x_4 = l_Tower_Start_C___lam__0(x_1);
+x_5 = lean_ctor_get(x_4, 0);
+lean_inc(x_5);
+x_6 = lean_ctor_get(x_4, 1);
+lean_inc(x_6);
+lean_dec_ref(x_4);
+x_7 = !lean_is_exclusive(x_2);
+if (x_7 == 0)
+{
+lean_object* x_8; lean_object* x_9; lean_object* x_10; lean_object* x_11; lean_object* x_12; lean_object* x_13; lean_object* x_14; lean_object* x_15; lean_object* x_16; 
+x_8 = lean_ctor_get(x_2, 0);
+x_9 = lean_ctor_get(x_2, 1);
+x_10 = l_Tower_Start_twist___closed__0;
+x_11 = lean_ctor_get(x_10, 0);
+lean_inc(x_11);
+x_12 = l_Tower_Start_x___closed__0;
+x_13 = lean_ctor_get(x_12, 0);
+lean_inc(x_13);
+x_14 = lean_alloc_closure((void*)(l_Tower_Start_twist___lam__0), 4, 3);
+lean_closure_set(x_14, 0, x_11);
+lean_closure_set(x_14, 1, x_5);
+lean_closure_set(x_14, 2, x_8);
+x_15 = lean_apply_1(x_13, x_14);
+x_16 = l_Tower_Seed_mul(x_6, x_9);
+lean_dec(x_9);
+lean_dec(x_6);
+lean_ctor_set(x_2, 1, x_16);
+lean_ctor_set(x_2, 0, x_15);
+return x_2;
+}
+else
+{
+lean_object* x_17; lean_object* x_18; lean_object* x_19; lean_object* x_20; lean_object* x_21; lean_object* x_22; lean_object* x_23; lean_object* x_24; lean_object* x_25; lean_object* x_26; 
+x_17 = lean_ctor_get(x_2, 0);
+x_18 = lean_ctor_get(x_2, 1);
+lean_inc(x_18);
+lean_inc(x_17);
+lean_dec(x_2);
+x_19 = l_Tower_Start_twist___closed__0;
+x_20 = lean_ctor_get(x_19, 0);
+lean_inc(x_20);
+x_21 = l_Tower_Start_x___closed__0;
+x_22 = lean_ctor_get(x_21, 0);
+lean_inc(x_22);
+x_23 = lean_alloc_closure((void*)(l_Tower_Start_twist___lam__0), 4, 3);
+lean_closure_set(x_23, 0, x_20);
+lean_closure_set(x_23, 1, x_5);
+lean_closure_set(x_23, 2, x_17);
+x_24 = lean_apply_1(x_22, x_23);
+x_25 = l_Tower_Seed_mul(x_6, x_18);
+lean_dec(x_18);
+lean_dec(x_6);
+x_26 = lean_alloc_ctor(0, 2, 0);
+lean_ctor_set(x_26, 0, x_24);
+lean_ctor_set(x_26, 1, x_25);
+return x_26;
+}
+}
+}
+}
+LEAN_EXPORT lean_object* l_Tower_Start_i___lam__0(lean_object* x_1) {
+_start:
+{
+lean_object* x_2; lean_object* x_3; 
+x_2 = lean_alloc_closure((void*)(l_Tower_Start_twist), 2, 1);
+lean_closure_set(x_2, 0, x_1);
+lean_inc_ref(x_2);
+x_3 = lean_alloc_ctor(0, 2, 0);
+lean_ctor_set(x_3, 0, x_2);
+lean_ctor_set(x_3, 1, x_2);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_i() {
+_start:
+{
+lean_object* x_1; 
+x_1 = lean_alloc_closure((void*)(l_Tower_Start_i___lam__0), 1, 0);
+return x_1;
+}
+}
+LEAN_EXPORT lean_object* l_MulEquiv_symm___at___Tower_diagonal___at___Tower_Start_data_spec__0_spec__0___redArg(lean_object* x_1) {
+_start:
+{
+lean_object* x_2; 
+x_2 = l_Equiv_symm___redArg(x_1);
+return x_2;
+}
+}
+LEAN_EXPORT lean_object* l_MulEquiv_symm___at___Tower_diagonal___at___Tower_Start_data_spec__0_spec__0(lean_object* x_1, lean_object* x_2) {
+_start:
+{
+lean_object* x_3; 
+x_3 = l_Equiv_symm___redArg(x_2);
+return x_3;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___lam__0(lean_object* x_1, lean_object* x_2, lean_object* x_3, lean_object* x_4) {
+_start:
+{
+lean_object* x_5; lean_object* x_6; lean_object* x_7; lean_object* x_8; 
+x_5 = lean_apply_1(x_1, x_2);
+x_6 = lean_ctor_get(x_5, 0);
+lean_inc(x_6);
+lean_dec_ref(x_5);
+x_7 = lean_apply_1(x_3, x_4);
+x_8 = lean_apply_1(x_6, x_7);
+return x_8;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___lam__1(lean_object* x_1, lean_object* x_2, lean_object* x_3, lean_object* x_4) {
+_start:
+{
+lean_object* x_5; lean_object* x_6; lean_object* x_7; lean_object* x_8; lean_object* x_9; 
+x_5 = lean_apply_1(x_1, x_2);
+x_6 = l_Equiv_symm___redArg(x_5);
+x_7 = lean_ctor_get(x_6, 0);
+lean_inc(x_7);
+lean_dec_ref(x_6);
+x_8 = lean_apply_1(x_3, x_4);
+x_9 = lean_apply_1(x_7, x_8);
+return x_9;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___lam__2(lean_object* x_1, lean_object* x_2) {
+_start:
+{
+lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+lean_inc_ref(x_2);
+lean_inc_ref(x_1);
+x_3 = lean_alloc_closure((void*)(l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___lam__0), 4, 2);
+lean_closure_set(x_3, 0, x_1);
+lean_closure_set(x_3, 1, x_2);
+x_4 = lean_alloc_closure((void*)(l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___lam__1), 4, 2);
+lean_closure_set(x_4, 0, x_1);
+lean_closure_set(x_4, 1, x_2);
+x_5 = lean_alloc_ctor(0, 2, 0);
+lean_ctor_set(x_5, 0, x_3);
+lean_ctor_set(x_5, 1, x_4);
+return x_5;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg(lean_object* x_1, lean_object* x_2) {
+_start:
+{
+lean_object* x_3; 
+x_3 = lean_alloc_closure((void*)(l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___lam__2), 2, 1);
+lean_closure_set(x_3, 0, x_2);
+return x_3;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0(lean_object* x_1, lean_object* x_2, lean_object* x_3, lean_object* x_4) {
+_start:
+{
+lean_object* x_5; 
+x_5 = l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg(x_1, x_4);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_data___closed__0() {
+_start:
+{
+lean_object* x_1; 
+x_1 = lean_alloc_closure((void*)(l_Tower_Start_i___lam__0), 1, 0);
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_data() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Tower_Start_data___closed__0;
+return x_1;
+}
+}
+LEAN_EXPORT lean_object* l_MulEquiv_symm___at___Tower_diagonal___at___Tower_Start_data_spec__0_spec__0___boxed(lean_object* x_1, lean_object* x_2) {
+_start:
+{
+lean_object* x_3; 
+x_3 = l_MulEquiv_symm___at___Tower_diagonal___at___Tower_Start_data_spec__0_spec__0(x_1, x_2);
+lean_dec_ref(x_1);
+return x_3;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg___boxed(lean_object* x_1, lean_object* x_2) {
+_start:
+{
+lean_object* x_3; 
+x_3 = l_Tower_diagonal___at___Tower_Start_data_spec__0___redArg(x_1, x_2);
+lean_dec_ref(x_1);
+return x_3;
+}
+}
+LEAN_EXPORT lean_object* l_Tower_diagonal___at___Tower_Start_data_spec__0___boxed(lean_object* x_1, lean_object* x_2, lean_object* x_3, lean_object* x_4) {
+_start:
+{
+lean_object* x_5; 
+x_5 = l_Tower_diagonal___at___Tower_Start_data_spec__0(x_1, x_2, x_3, x_4);
+lean_dec(x_3);
+lean_dec_ref(x_2);
+lean_dec_ref(x_1);
+return x_5;
+}
+}
+LEAN_EXPORT lean_object* l_MulEquiv_toMonoidHom___at___Tower_Start_embedX_spec__0(lean_object* x_1) {
+_start:
+{
+lean_object* x_2; 
+x_2 = lean_ctor_get(x_1, 0);
+lean_inc(x_2);
+return x_2;
+}
+}
+LEAN_EXPORT lean_object* l_MonoidHom_comp___at___Tower_Start_embedX_spec__1___lam__0(lean_object* x_1, lean_object* x_2, lean_object* x_3) {
+_start:
+{
+lean_object* x_4; lean_object* x_5; 
+x_4 = lean_apply_1(x_1, x_3);
+x_5 = lean_apply_1(x_2, x_4);
+return x_5;
+}
+}
+LEAN_EXPORT lean_object* l_MonoidHom_comp___at___Tower_Start_embedX_spec__1(lean_object* x_1, lean_object* x_2) {
+_start:
+{
+lean_object* x_3; 
+x_3 = lean_alloc_closure((void*)(l_MonoidHom_comp___at___Tower_Start_embedX_spec__1___lam__0), 3, 2);
+lean_closure_set(x_3, 0, x_2);
+lean_closure_set(x_3, 1, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_embedX___closed__0() {
+_start:
+{
+lean_object* x_1; 
+x_1 = lean_alloc_closure((void*)(l_Tower_Start_lift___lam__0), 1, 0);
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_embedX() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_embedX___closed__0;
+x_2 = l_Tower_PGroup_autEquiv;
+x_3 = l_MulEquiv_toMonoidHom___at___Tower_Start_embedX_spec__0(x_2);
+x_4 = l_MonoidHom_comp___at___Tower_Start_embedX_spec__1(x_1, x_3);
+return x_4;
+}
+}
+LEAN_EXPORT lean_object* l_MulEquiv_toMonoidHom___at___Tower_Start_embedX_spec__0___boxed(lean_object* x_1) {
+_start:
+{
+lean_object* x_2; 
+x_2 = l_MulEquiv_toMonoidHom___at___Tower_Start_embedX_spec__0(x_1);
+lean_dec_ref(x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(4u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__1() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__2() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__1;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__3() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__2;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__4() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(0u);
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__5() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__4;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__6() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__5;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__7() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__6;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__3;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__8() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__4;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__9() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__8;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__10() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__9;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__2;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__11() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__10;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__7;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__12() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__18;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__13() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__12;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__14() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__13;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__15() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__28;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__14;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__16() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__15;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__11;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__17() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__24;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__13;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__18() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__17;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__16;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__19() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(2u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__20() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__19;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__21() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__20;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__22() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__21;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__23() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__9;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__22;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__24() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__23;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__18;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__25() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__14;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__21;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__26() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__25;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__24;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__27() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_3, x_2, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__28() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__27;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__29() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__28;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__30() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__29;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__31() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(4u);
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__32() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__31;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__33() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__32;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__34() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__33;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__30;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__35() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__34;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__26;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__36() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__31;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__37() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__36;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__38() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__37;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__29;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__39() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__38;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__35;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__40() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(0u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__41() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__40;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__42() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__41;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__43() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__42;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__44() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(6u);
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__45() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__44;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__46() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__45;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__47() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__46;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__43;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__48() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__47;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__39;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__49() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__44;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__50() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__49;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__51() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__50;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__42;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__52() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__51;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__48;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__53() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__44;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__18;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__54() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__53;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__55() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__54;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__56() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(5u);
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__57() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__56;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__58() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__57;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__59() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__58;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__55;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__60() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__59;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__52;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__61() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__56;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__62() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__61;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__63() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__62;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__54;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__64() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__63;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__60;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__65() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(7u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_var___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__66() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(1u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__67() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__66;
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__68() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__2;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__69() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__68;
+x_2 = 2;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__67;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__70() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__69;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__71() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__33;
+x_2 = 3;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__67;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__72() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__32;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__71;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__73() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__72;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__74() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__73;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__70;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__75() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__74;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__76() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__75;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__65;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__77() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__76;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__78() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__77;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__14;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__79() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__78;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__64;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__80() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__65;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__81() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__80;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__82() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__81;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__13;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__83() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__82;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__79;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__84() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__22;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__4;
+x_3 = lean_unsigned_to_nat(2u);
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(x_4, x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__85() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; lean_object* x_6; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__7;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__84;
+x_3 = lean_unsigned_to_nat(3u);
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_unsigned_to_nat(2u);
+x_6 = l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(x_5, x_4, x_3, x_2, x_1);
+return x_6;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__86() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; lean_object* x_6; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__31;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__85;
+x_3 = lean_unsigned_to_nat(4u);
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_unsigned_to_nat(3u);
+x_6 = l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(x_5, x_4, x_3, x_2, x_1);
+return x_6;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__87() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; lean_object* x_6; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__56;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__86;
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_unsigned_to_nat(4u);
+x_6 = l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(x_5, x_4, x_3, x_2, x_1);
+return x_6;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__88() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__65;
+x_2 = 0;
+x_3 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__87;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__89() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__88;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__90() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__89;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__91() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__90;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__83;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__91;
+return x_1;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; 
+x_1 = lean_mk_string_unchecked("262 73 0 1 2 0\n263 -92 0 1 3 0\n264 -88 -91 0 263 7 0\n265 64 0 262 62 0\n266 -72 0 262 63 0\n267 5 71 0 266 67 0\n268 38 0 265 89 0\n269 -63 0 265 90 0\n270 -5 62 0 269 94 0\n271 36 0 268 162 0\n272 -37 0 268 163 0\n273 33 34 0 272 167 0\n274 30 0 271 168 0\n275 -35 0 271 169 0\n276 -33 -34 0 275 173 0\n277 28 0 274 185 0\n278 -29 0 274 186 0\n279 2 -26 0 278 190 0\n280 25 0 277 191 0\n281 -27 0 277 192 0\n282 -2 26 0 281 196 0\n283 23 0 280 201 0\n284 -24 0 280 202 0\n285 3 -21 0 284 206 0\n286 20 0 283 207 0\n287 -22 0 283 208 0\n288 -3 21 0 287 212 0\n289 18 0 286 217 0\n290 -19 0 286 218 0\n291 4 -16 0 290 222 0\n292 15 0 289 223 0\n293 -17 0 289 224 0\n294 -4 16 0 293 228 0\n295 13 0 292 233 0\n296 -14 0 292 234 0\n297 5 -11 0 296 238 0\n298 10 0 295 239 0\n299 -12 0 295 240 0\n300 -5 11 0 299 244 0\n301 -8 0 298 249 0\n302 -9 0 298 250 0\n303 6 -7 0 302 254 0\n304 -6 7 0 301 257 0\n305 5 -42 0 267 148 69 140 71 0\n306 -39 76 -5 0 270 96 99 102 104 118 33 28 126 29 279 273 184 176 0\n307 76 -5 0 179 270 96 99 102 104 119 306 30 123 28 282 32 183 276 178 0\n308 -40 79 47 0 24 115 19 288 20 0\n309 79 48 47 0 308 21 112 19 285 23 0\n310 -41 82 50 0 42 137 37 294 38 0\n311 -42 -43 0 60 51 305 270 300 95 96 47 151 99 46 159 101 102 304 129 105 56 107 55 264 10 307 108 309 130 16 13 310 39 134 37 291 41 0\n312 52 0 74 101 72 99 69 96 267 270 0\n313 -50 0 312 129 0\n314 -51 0 312 130 0\n315 82 0 313 314 310 39 134 37 291 41 0\n316 -5 42 0 270 145 96 141 98 0\n317 39 45 66 0 123 85 0\n318 -46 66 65 0 118 119 317 126 88 0\n319 -39 76 5 0 267 69 72 75 78 80 33 88 28 282 29 181 273 177 0\n320 -43 0 315 60 311 48 316 267 182 297 68 69 50 151 72 46 159 75 304 78 56 81 55 77 264 107 108 10 309 13 16 319 30 85 28 279 32 180 276 178 0\n321 -87 0 320 57 0\n322 2 65 75 0 320 321 315 83 279 318 180 104 102 99 96 270 267 182 297 305 68 69 178 50 48 152 72 276 46 156 75 32 303 77 28 59 107 108 55 309 264 16 10 13 0\n323 -5 0 320 321 315 270 300 307 316 95 96 47 51 152 99 46 156 102 303 105 59 107 108 55 309 264 16 10 13 0\n324 71 0 323 267 0\n325 -11 0 323 297 0\n326 -42 0 323 305 0\n327 58 0 324 68 0\n328 70 0 324 69 0\n329 -83 0 325 50 0\n330 -84 0 326 48 0\n331 -57 0 327 152 0\n332 69 0 328 72 0\n333 85 0 329 330 46 0\n334 -6 0 331 320 156 0\n335 68 0 332 75 0\n336 -7 0 334 303 0\n337 49 0 335 77 0\n338 67 0 335 78 0\n339 -86 0 336 59 0\n340 -47 0 337 107 0\n341 -48 0 337 108 0\n342 -65 0 338 80 0\n343 -66 0 338 81 0\n344 88 0 339 321 55 0\n345 79 0 341 340 309 0\n346 -91 0 344 264 0\n347 -90 0 346 333 10 0\n348 -89 0 347 315 13 0\n349 -76 0 348 345 16 0\n350 -39 0 349 323 319 0\n351 -75 0 350 30 0\n352 -2 0 350 343 85 0\n353 0 352 351 342 322 0\n", 2592, 2592);
+return x_1;
+}
+}
+static lean_object* _init_l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1___closed__0;
+return x_1;
+}
+}
+static uint8_t _init_l___private_Tower_Start_0__Tower_Start_act__z___reflection__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1___closed__0;
+x_2 = l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1;
+x_3 = l_Std_Tactic_BVDecide_Reflect_verifyBVExpr(x_2, x_1);
+return x_3;
+}
+}
+static uint8_t _init_l___private_Tower_Start_0__Tower_Start_act__z___reflection__def__1__1() {
+_start:
+{
+uint8_t x_1; 
+x_1 = l___private_Tower_Start_0__Tower_Start_act__z___reflection__def__1__1___closed__0;
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__2;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__9;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__1() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__6;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__19;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__2() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; lean_object* x_6; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__1;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = lean_unsigned_to_nat(1u);
+x_6 = l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(x_5, x_4, x_3, x_2, x_1);
+return x_6;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__3() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__2;
+x_2 = 2;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__4() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__2;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__3;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__5() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__2;
+x_2 = lean_unsigned_to_nat(4u);
+x_3 = lean_unsigned_to_nat(1u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__6() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__5;
+x_2 = 2;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__1;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__7() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__6;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__6;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__8() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; lean_object* x_6; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__7;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__12;
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = lean_unsigned_to_nat(1u);
+x_6 = l_Std_Tactic_BVDecide_BVExpr_append___override___redArg(x_5, x_4, x_3, x_2, x_1);
+return x_6;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__9() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__8;
+x_2 = 2;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__4;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__10() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__9;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__11() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__10;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__12() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__11;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__31;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__13() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__12;
+x_2 = l_Tower_Start_parity__mul___expr__def__1__1___closed__5;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__14() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__9;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__15() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__14;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__16() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__15;
+x_2 = l_Tower_Start_parity__iff___expr__def__1__1___closed__30;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__17() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__16;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__13;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__18() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__54;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(3u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__19() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__18;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__20() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__19;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__21() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__20;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__22() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(6u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__23() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__22;
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__24() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__23;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__25() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__24;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__26() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__25;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__21;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__27() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__26;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__17;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__28() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(4u);
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__29() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__28;
+x_2 = lean_unsigned_to_nat(5u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__30() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__29;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__0;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__31() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__30;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__32() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__31;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__20;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__33() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__32;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__27;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__34() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__6;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__17;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__35() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__34;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__36() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__35;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__21;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__37() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__36;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__33;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__38() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = lean_unsigned_to_nat(2u);
+x_2 = lean_unsigned_to_nat(4u);
+x_3 = l_BitVec_ofNat(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__39() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__38;
+x_2 = lean_unsigned_to_nat(4u);
+x_3 = l_Std_Tactic_BVDecide_BVExpr_const___override(x_2, x_1);
+return x_3;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__40() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__39;
+x_2 = 0;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__17;
+x_4 = lean_unsigned_to_nat(4u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__41() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__40;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__42() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__41;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__20;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__43() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__42;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__37;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__44() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__17;
+x_2 = 2;
+x_3 = l_Tower_Start_parity__iff___expr__def__1__1___closed__3;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__45() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__44;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__46() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__64;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__45;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__47() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__46;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__48() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__47;
+x_2 = lean_unsigned_to_nat(1u);
+x_3 = lean_unsigned_to_nat(4u);
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_extract___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__49() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__3;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__48;
+x_4 = lean_unsigned_to_nat(1u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__50() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__49;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__51() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__50;
+x_2 = lean_alloc_ctor(2, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__52() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__44;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__51;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__53() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__52;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__43;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__54() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__48;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__50;
+x_3 = 3;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__55() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__54;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__53;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__56() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__2;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__47;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__57() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__iff___expr__def__1__1___closed__32;
+x_2 = 2;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__56;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__58() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__57;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__59() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__32;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__47;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__60() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__59;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__61() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__60;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__58;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__62() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__56;
+x_2 = 2;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__29;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__63() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__62;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__64() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__59;
+x_2 = 3;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__29;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__65() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_parity__mul___expr__def__1__1___closed__32;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__64;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__66() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; lean_object* x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__65;
+x_2 = lean_box(0);
+x_3 = lean_unsigned_to_nat(5u);
+x_4 = l_Std_Tactic_BVDecide_BVExpr_un___override(x_3, x_2, x_1);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__67() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__66;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__63;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = l_Std_Tactic_BVDecide_BVExpr_bin___override(x_4, x_3, x_2, x_1);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__68() {
+_start:
+{
+lean_object* x_1; uint8_t x_2; lean_object* x_3; lean_object* x_4; lean_object* x_5; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__67;
+x_2 = 0;
+x_3 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__61;
+x_4 = lean_unsigned_to_nat(5u);
+x_5 = lean_alloc_ctor(0, 3, 1);
+lean_ctor_set(x_5, 0, x_4);
+lean_ctor_set(x_5, 1, x_3);
+lean_ctor_set(x_5, 2, x_1);
+lean_ctor_set_uint8(x_5, sizeof(void*)*3, x_2);
+return x_5;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__69() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__68;
+x_2 = lean_alloc_ctor(0, 1, 0);
+lean_ctor_set(x_2, 0, x_1);
+return x_2;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__70() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; lean_object* x_4; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__69;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__55;
+x_3 = 0;
+x_4 = lean_alloc_ctor(3, 2, 1);
+lean_ctor_set(x_4, 0, x_2);
+lean_ctor_set(x_4, 1, x_1);
+lean_ctor_set_uint8(x_4, sizeof(void*)*2, x_3);
+return x_4;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___expr__def__1__1() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Tower_Start_odd__orbit___expr__def__1__1___closed__70;
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___cert__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; 
+x_1 = lean_mk_string_unchecked("479 143 0 1 2 0\n480 173 0 1 3 0\n481 172 0 480 6 0\n482 171 0 481 9 0\n483 170 0 482 12 0\n484 157 0 483 14 0\n485 -155 0 484 44 0\n486 -156 0 484 45 0\n487 84 -146 0 486 49 0\n488 -84 146 0 485 52 0\n489 125 0 479 122 0\n490 81 0 489 176 0\n491 -124 0 489 177 0\n492 91 123 0 491 181 0\n493 70 0 490 279 0\n494 80 0 490 280 0\n495 79 0 494 283 0\n496 78 0 495 286 0\n497 -71 0 496 288 0\n498 -75 0 497 247 0\n499 72 0 496 289 0\n500 -103 0 499 245 0\n501 104 0 500 498 243 0\n502 -106 0 501 236 0\n503 56 0 493 299 0\n504 69 0 493 300 0\n505 68 0 504 303 0\n506 67 0 505 306 0\n507 66 0 506 309 0\n508 -57 0 507 311 0\n509 98 0 508 497 255 0\n510 -99 0 509 251 0\n511 -105 0 510 238 0\n512 107 0 511 502 234 0\n513 44 0 503 324 0\n514 5 0 513 360 0\n515 -91 0 514 276 0\n516 123 0 515 492 0\n517 122 0 516 183 0\n518 121 0 517 186 0\n519 120 0 518 189 0\n520 113 0 519 191 0\n521 -112 0 520 224 0\n522 92 0 521 512 228 0\n523 -145 0 522 57 0\n524 -84 0 522 488 61 53 0\n525 -146 0 524 487 0\n526 -144 0 524 59 0\n527 0 525 526 523 55 0\n", 990, 990);
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_odd__orbit___cert__def__1__1() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Tower_Start_odd__orbit___cert__def__1__1___closed__0;
+return x_1;
+}
+}
+static uint8_t _init_l_Tower_Start_odd__orbit___reflection__def__1__1___closed__0() {
+_start:
+{
+lean_object* x_1; lean_object* x_2; uint8_t x_3; 
+x_1 = l_Tower_Start_odd__orbit___cert__def__1__1___closed__0;
+x_2 = l_Tower_Start_odd__orbit___expr__def__1__1;
+x_3 = l_Std_Tactic_BVDecide_Reflect_verifyBVExpr(x_2, x_1);
+return x_3;
+}
+}
+static uint8_t _init_l_Tower_Start_odd__orbit___reflection__def__1__1() {
+_start:
+{
+uint8_t x_1; 
+x_1 = l_Tower_Start_odd__orbit___reflection__def__1__1___closed__0;
+return x_1;
+}
+}
+static lean_object* _init_l_Tower_Start_input() {
+_start:
+{
+lean_object* x_1; 
+x_1 = l_Tower_Start_data___closed__0;
+return x_1;
+}
+}
+lean_object* initialize_Init(uint8_t builtin, lean_object*);
+lean_object* initialize_Tower_StartBase(uint8_t builtin, lean_object*);
+static bool _G_initialized = false;
+LEAN_EXPORT lean_object* initialize_Tower_Start(uint8_t builtin, lean_object* w) {
+lean_object * res;
+if (_G_initialized) return lean_io_result_mk_ok(lean_box(0));
+_G_initialized = true;
+res = initialize_Init(builtin, lean_io_mk_world());
+if (lean_io_result_is_error(res)) return res;
+lean_dec_ref(res);
+res = initialize_Tower_StartBase(builtin, lean_io_mk_world());
+if (lean_io_result_is_error(res)) return res;
+lean_dec_ref(res);
+l_Tower_Start_x___lam__0___closed__0 = _init_l_Tower_Start_x___lam__0___closed__0();
+lean_mark_persistent(l_Tower_Start_x___lam__0___closed__0);
+l_Tower_Start_x___lam__0___closed__1 = _init_l_Tower_Start_x___lam__0___closed__1();
+lean_mark_persistent(l_Tower_Start_x___lam__0___closed__1);
+l_Tower_Start_x___lam__0___closed__2 = _init_l_Tower_Start_x___lam__0___closed__2();
+lean_mark_persistent(l_Tower_Start_x___lam__0___closed__2);
+l_Tower_Start_x___lam__0___closed__3 = _init_l_Tower_Start_x___lam__0___closed__3();
+lean_mark_persistent(l_Tower_Start_x___lam__0___closed__3);
+l_Tower_Start_x___closed__0 = _init_l_Tower_Start_x___closed__0();
+lean_mark_persistent(l_Tower_Start_x___closed__0);
+l_Tower_Start_x___closed__1 = _init_l_Tower_Start_x___closed__1();
+lean_mark_persistent(l_Tower_Start_x___closed__1);
+l_Tower_Start_x = _init_l_Tower_Start_x();
+lean_mark_persistent(l_Tower_Start_x);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__0 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__0();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__0);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__1 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__1();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__1);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__2 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__2();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__2);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__3 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__3();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__3);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__4 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__4();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__4);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__5 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__5();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__5);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__6 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__6();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__6);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__7 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__7();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__7);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__8 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__8();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__8);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__9 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__9();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__9);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__10 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__10();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__10);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__11 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__11();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__11);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__12 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__12();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__12);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__13 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__13();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__13);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__14 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__14();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__14);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__15 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__15();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__15);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__16 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__16();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__16);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__17 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__17();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__17);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__18 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__18();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__18);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__19 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__19();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__19);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__20 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__20();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__20);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__21 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__21();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__21);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__22 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__22();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__22);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__23 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__23();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__23);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__24 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__24();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__24);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__25 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__25();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__25);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__26 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__26();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__26);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__27 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__27();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__27);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__28 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__28();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__28);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__29 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__29();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__29);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__30 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__30();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__30);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__31 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__31();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__31);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__32 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__32();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__32);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__33 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__33();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__33);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__34 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__34();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__34);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__35 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__35();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__35);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__36 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__36();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__36);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__37 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__37();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__37);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__38 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__38();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__38);
+l_Tower_Start_parity__mul___expr__def__1__1___closed__39 = _init_l_Tower_Start_parity__mul___expr__def__1__1___closed__39();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1___closed__39);
+l_Tower_Start_parity__mul___expr__def__1__1 = _init_l_Tower_Start_parity__mul___expr__def__1__1();
+lean_mark_persistent(l_Tower_Start_parity__mul___expr__def__1__1);
+l_Tower_Start_parity__mul___cert__def__1__1___closed__0 = _init_l_Tower_Start_parity__mul___cert__def__1__1___closed__0();
+lean_mark_persistent(l_Tower_Start_parity__mul___cert__def__1__1___closed__0);
+l_Tower_Start_parity__mul___cert__def__1__1 = _init_l_Tower_Start_parity__mul___cert__def__1__1();
+lean_mark_persistent(l_Tower_Start_parity__mul___cert__def__1__1);
+l_Tower_Start_parity__mul___reflection__def__1__1___closed__0 = _init_l_Tower_Start_parity__mul___reflection__def__1__1___closed__0();
+l_Tower_Start_parity__mul___reflection__def__1__1 = _init_l_Tower_Start_parity__mul___reflection__def__1__1();
+l_Tower_Start_parity__iff___expr__def__1__1___closed__0 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__0();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__0);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__1 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__1();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__1);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__2 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__2();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__2);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__3 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__3();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__3);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__4 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__4();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__4);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__5 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__5();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__5);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__6 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__6();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__6);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__7 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__7();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__7);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__8 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__8();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__8);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__9 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__9();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__9);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__10 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__10();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__10);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__11 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__11();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__11);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__12 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__12();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__12);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__13 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__13();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__13);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__14 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__14();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__14);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__15 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__15();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__15);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__16 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__16();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__16);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__17 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__17();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__17);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__18 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__18();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__18);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__19 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__19();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__19);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__20 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__20();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__20);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__21 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__21();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__21);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__22 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__22();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__22);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__23 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__23();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__23);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__24 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__24();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__24);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__25 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__25();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__25);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__26 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__26();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__26);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__27 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__27();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__27);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__28 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__28();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__28);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__29 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__29();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__29);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__30 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__30();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__30);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__31 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__31();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__31);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__32 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__32();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__32);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__33 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__33();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__33);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__34 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__34();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__34);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__35 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__35();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__35);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__36 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__36();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__36);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__37 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__37();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__37);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__38 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__38();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__38);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__39 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__39();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__39);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__40 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__40();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__40);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__41 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__41();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__41);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__42 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__42();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__42);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__43 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__43();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__43);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__44 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__44();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__44);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__45 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__45();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__45);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__46 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__46();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__46);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__47 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__47();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__47);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__48 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__48();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__48);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__49 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__49();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__49);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__50 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__50();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__50);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__51 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__51();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__51);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__52 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__52();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__52);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__53 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__53();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__53);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__54 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__54();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__54);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__55 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__55();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__55);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__56 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__56();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__56);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__57 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__57();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__57);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__58 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__58();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__58);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__59 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__59();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__59);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__60 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__60();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__60);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__61 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__61();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__61);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__62 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__62();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__62);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__63 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__63();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__63);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__64 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__64();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__64);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__65 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__65();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__65);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__66 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__66();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__66);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__67 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__67();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__67);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__68 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__68();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__68);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__69 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__69();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__69);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__70 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__70();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__70);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__71 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__71();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__71);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__72 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__72();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__72);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__73 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__73();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__73);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__74 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__74();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__74);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__75 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__75();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__75);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__76 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__76();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__76);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__77 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__77();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__77);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__78 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__78();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__78);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__79 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__79();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__79);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__80 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__80();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__80);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__81 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__81();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__81);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__82 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__82();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__82);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__83 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__83();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__83);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__84 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__84();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__84);
+l_Tower_Start_parity__iff___expr__def__1__1___closed__85 = _init_l_Tower_Start_parity__iff___expr__def__1__1___closed__85();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1___closed__85);
+l_Tower_Start_parity__iff___expr__def__1__1 = _init_l_Tower_Start_parity__iff___expr__def__1__1();
+lean_mark_persistent(l_Tower_Start_parity__iff___expr__def__1__1);
+l_Tower_Start_parity__iff___cert__def__1__1___closed__0 = _init_l_Tower_Start_parity__iff___cert__def__1__1___closed__0();
+lean_mark_persistent(l_Tower_Start_parity__iff___cert__def__1__1___closed__0);
+l_Tower_Start_parity__iff___cert__def__1__1 = _init_l_Tower_Start_parity__iff___cert__def__1__1();
+lean_mark_persistent(l_Tower_Start_parity__iff___cert__def__1__1);
+l_Tower_Start_parity__iff___reflection__def__1__1___closed__0 = _init_l_Tower_Start_parity__iff___reflection__def__1__1___closed__0();
+l_Tower_Start_parity__iff___reflection__def__1__1 = _init_l_Tower_Start_parity__iff___reflection__def__1__1();
+l_Tower_Start_twist___lam__0___closed__0 = _init_l_Tower_Start_twist___lam__0___closed__0();
+lean_mark_persistent(l_Tower_Start_twist___lam__0___closed__0);
+l_Tower_Start_twist___closed__0 = _init_l_Tower_Start_twist___closed__0();
+lean_mark_persistent(l_Tower_Start_twist___closed__0);
+l_Tower_Start_i = _init_l_Tower_Start_i();
+lean_mark_persistent(l_Tower_Start_i);
+l_Tower_Start_data___closed__0 = _init_l_Tower_Start_data___closed__0();
+lean_mark_persistent(l_Tower_Start_data___closed__0);
+l_Tower_Start_data = _init_l_Tower_Start_data();
+lean_mark_persistent(l_Tower_Start_data);
+l_Tower_Start_embedX___closed__0 = _init_l_Tower_Start_embedX___closed__0();
+lean_mark_persistent(l_Tower_Start_embedX___closed__0);
+l_Tower_Start_embedX = _init_l_Tower_Start_embedX();
+lean_mark_persistent(l_Tower_Start_embedX);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__0 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__0();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__0);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__1 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__1();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__1);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__2 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__2();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__2);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__3 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__3();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__3);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__4 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__4();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__4);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__5 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__5();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__5);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__6 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__6();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__6);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__7 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__7();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__7);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__8 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__8();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__8);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__9 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__9();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__9);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__10 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__10();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__10);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__11 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__11();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__11);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__12 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__12();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__12);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__13 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__13();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__13);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__14 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__14();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__14);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__15 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__15();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__15);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__16 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__16();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__16);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__17 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__17();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__17);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__18 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__18();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__18);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__19 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__19();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__19);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__20 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__20();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__20);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__21 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__21();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__21);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__22 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__22();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__22);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__23 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__23();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__23);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__24 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__24();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__24);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__25 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__25();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__25);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__26 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__26();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__26);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__27 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__27();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__27);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__28 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__28();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__28);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__29 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__29();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__29);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__30 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__30();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__30);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__31 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__31();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__31);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__32 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__32();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__32);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__33 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__33();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__33);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__34 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__34();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__34);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__35 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__35();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__35);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__36 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__36();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__36);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__37 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__37();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__37);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__38 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__38();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__38);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__39 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__39();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__39);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__40 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__40();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__40);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__41 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__41();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__41);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__42 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__42();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__42);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__43 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__43();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__43);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__44 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__44();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__44);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__45 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__45();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__45);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__46 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__46();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__46);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__47 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__47();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__47);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__48 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__48();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__48);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__49 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__49();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__49);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__50 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__50();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__50);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__51 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__51();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__51);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__52 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__52();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__52);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__53 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__53();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__53);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__54 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__54();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__54);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__55 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__55();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__55);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__56 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__56();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__56);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__57 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__57();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__57);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__58 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__58();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__58);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__59 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__59();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__59);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__60 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__60();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__60);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__61 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__61();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__61);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__62 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__62();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__62);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__63 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__63();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__63);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__64 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__64();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__64);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__65 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__65();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__65);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__66 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__66();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__66);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__67 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__67();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__67);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__68 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__68();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__68);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__69 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__69();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__69);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__70 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__70();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__70);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__71 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__71();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__71);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__72 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__72();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__72);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__73 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__73();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__73);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__74 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__74();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__74);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__75 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__75();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__75);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__76 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__76();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__76);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__77 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__77();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__77);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__78 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__78();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__78);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__79 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__79();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__79);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__80 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__80();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__80);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__81 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__81();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__81);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__82 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__82();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__82);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__83 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__83();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__83);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__84 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__84();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__84);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__85 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__85();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__85);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__86 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__86();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__86);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__87 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__87();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__87);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__88 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__88();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__88);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__89 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__89();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__89);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__90 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__90();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__90);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__91 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__91();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1___closed__91);
+l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1 = _init_l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___expr__def__1__1);
+l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1___closed__0 = _init_l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1___closed__0();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1___closed__0);
+l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1 = _init_l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1();
+lean_mark_persistent(l___private_Tower_Start_0__Tower_Start_act__z___cert__def__1__1);
+l___private_Tower_Start_0__Tower_Start_act__z___reflection__def__1__1___closed__0 = _init_l___private_Tower_Start_0__Tower_Start_act__z___reflection__def__1__1___closed__0();
+l___private_Tower_Start_0__Tower_Start_act__z___reflection__def__1__1 = _init_l___private_Tower_Start_0__Tower_Start_act__z___reflection__def__1__1();
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__0 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__0();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__0);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__1 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__1();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__1);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__2 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__2();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__2);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__3 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__3();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__3);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__4 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__4();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__4);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__5 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__5();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__5);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__6 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__6();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__6);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__7 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__7();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__7);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__8 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__8();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__8);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__9 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__9();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__9);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__10 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__10();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__10);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__11 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__11();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__11);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__12 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__12();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__12);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__13 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__13();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__13);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__14 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__14();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__14);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__15 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__15();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__15);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__16 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__16();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__16);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__17 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__17();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__17);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__18 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__18();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__18);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__19 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__19();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__19);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__20 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__20();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__20);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__21 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__21();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__21);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__22 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__22();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__22);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__23 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__23();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__23);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__24 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__24();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__24);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__25 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__25();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__25);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__26 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__26();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__26);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__27 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__27();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__27);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__28 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__28();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__28);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__29 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__29();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__29);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__30 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__30();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__30);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__31 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__31();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__31);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__32 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__32();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__32);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__33 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__33();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__33);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__34 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__34();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__34);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__35 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__35();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__35);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__36 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__36();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__36);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__37 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__37();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__37);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__38 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__38();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__38);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__39 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__39();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__39);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__40 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__40();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__40);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__41 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__41();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__41);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__42 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__42();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__42);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__43 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__43();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__43);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__44 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__44();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__44);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__45 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__45();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__45);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__46 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__46();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__46);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__47 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__47();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__47);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__48 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__48();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__48);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__49 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__49();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__49);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__50 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__50();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__50);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__51 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__51();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__51);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__52 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__52();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__52);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__53 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__53();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__53);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__54 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__54();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__54);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__55 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__55();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__55);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__56 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__56();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__56);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__57 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__57();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__57);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__58 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__58();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__58);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__59 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__59();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__59);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__60 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__60();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__60);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__61 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__61();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__61);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__62 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__62();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__62);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__63 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__63();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__63);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__64 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__64();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__64);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__65 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__65();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__65);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__66 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__66();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__66);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__67 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__67();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__67);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__68 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__68();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__68);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__69 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__69();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__69);
+l_Tower_Start_odd__orbit___expr__def__1__1___closed__70 = _init_l_Tower_Start_odd__orbit___expr__def__1__1___closed__70();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1___closed__70);
+l_Tower_Start_odd__orbit___expr__def__1__1 = _init_l_Tower_Start_odd__orbit___expr__def__1__1();
+lean_mark_persistent(l_Tower_Start_odd__orbit___expr__def__1__1);
+l_Tower_Start_odd__orbit___cert__def__1__1___closed__0 = _init_l_Tower_Start_odd__orbit___cert__def__1__1___closed__0();
+lean_mark_persistent(l_Tower_Start_odd__orbit___cert__def__1__1___closed__0);
+l_Tower_Start_odd__orbit___cert__def__1__1 = _init_l_Tower_Start_odd__orbit___cert__def__1__1();
+lean_mark_persistent(l_Tower_Start_odd__orbit___cert__def__1__1);
+l_Tower_Start_odd__orbit___reflection__def__1__1___closed__0 = _init_l_Tower_Start_odd__orbit___reflection__def__1__1___closed__0();
+l_Tower_Start_odd__orbit___reflection__def__1__1 = _init_l_Tower_Start_odd__orbit___reflection__def__1__1();
+l_Tower_Start_input = _init_l_Tower_Start_input();
+lean_mark_persistent(l_Tower_Start_input);
+return lean_io_result_mk_ok(lean_box(0));
+}
+#ifdef __cplusplus
+}
+#endif

@@ -1,0 +1,83 @@
+A finite group with divergent automorphism tower
+
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+mathlib4 v4.24.0
+
+Fresh compilation of project modules against cached library dependencies.
+Each entry records a successful exit of lean -o on the named source file.
+The module names are sorted here for ease of lookup.
+
+PASS   lean -o Tower/Affine.olean Tower/Affine.lean
+PASS   lean -o Tower/AffineStart.olean Tower/AffineStart.lean
+PASS   lean -o Tower/Asymptotic.olean Tower/Asymptotic.lean
+PASS   lean -o Tower/AutModel.olean Tower/AutModel.lean
+PASS   lean -o Tower/Auxiliary.olean Tower/Auxiliary.lean
+PASS   lean -o Tower/CenterAction.olean Tower/CenterAction.lean
+PASS   lean -o Tower/Chain.olean Tower/Chain.lean
+PASS   lean -o Tower/Cohom.olean Tower/Cohom.lean
+PASS   lean -o Tower/CohomBridge.olean Tower/CohomBridge.lean
+PASS   lean -o Tower/Commutant.olean Tower/Commutant.lean
+PASS   lean -o Tower/Conjugation.olean Tower/Conjugation.lean
+PASS   lean -o Tower/Consequences.olean Tower/Consequences.lean
+PASS   lean -o Tower/Construction.olean Tower/Construction.lean
+PASS   lean -o Tower/CoordinateChange.olean Tower/CoordinateChange.lean
+PASS   lean -o Tower/Core.olean Tower/Core.lean
+PASS   lean -o Tower/CoreGroup.olean Tower/CoreGroup.lean
+PASS   lean -o Tower/Divergence.olean Tower/Divergence.lean
+PASS   lean -o Tower/Equipped.olean Tower/Equipped.lean
+PASS   lean -o Tower/Examples.olean Tower/Examples.lean
+PASS   lean -o Tower/Exhaustion.olean Tower/Exhaustion.lean
+PASS   lean -o Tower/Extend.olean Tower/Extend.lean
+PASS   lean -o Tower/Family.olean Tower/Family.lean
+PASS   lean -o Tower/FirstLink.olean Tower/FirstLink.lean
+PASS   lean -o Tower/Graph.olean Tower/Graph.lean
+PASS   lean -o Tower/Growth.olean Tower/Growth.lean
+PASS   lean -o Tower/Lag.olean Tower/Lag.lean
+PASS   lean -o Tower/LagSplit.olean Tower/LagSplit.lean
+PASS   lean -o Tower/Limit.olean Tower/Limit.lean
+PASS   lean -o Tower/Linear.olean Tower/Linear.lean
+PASS   lean -o Tower/Link.olean Tower/Link.lean
+PASS   lean -o Tower/Logarithm.olean Tower/Logarithm.lean
+PASS   lean -o Tower/Marked.olean Tower/Marked.lean
+PASS   lean -o Tower/Natural.olean Tower/Natural.lean
+PASS   lean -o Tower/Next.olean Tower/Next.lean
+PASS   lean -o Tower/NextQ.olean Tower/NextQ.lean
+PASS   lean -o Tower/NextY.olean Tower/NextY.lean
+PASS   lean -o Tower/Normalize.olean Tower/Normalize.lean
+PASS   lean -o Tower/NormalizeGL.olean Tower/NormalizeGL.lean
+PASS   lean -o Tower/NormalizedY.olean Tower/NormalizedY.lean
+PASS   lean -o Tower/Orders.olean Tower/Orders.lean
+PASS   lean -o Tower/Product.olean Tower/Product.lean
+PASS   lean -o Tower/QAction.olean Tower/QAction.lean
+PASS   lean -o Tower/QNormalized.olean Tower/QNormalized.lean
+PASS   lean -o Tower/QShear.olean Tower/QShear.lean
+PASS   lean -o Tower/QStep.olean Tower/QStep.lean
+PASS   lean -o Tower/QSystem.olean Tower/QSystem.lean
+PASS   lean -o Tower/Recover.olean Tower/Recover.lean
+PASS   lean -o Tower/RecoverMark.olean Tower/RecoverMark.lean
+PASS   lean -o Tower/Recurrence.olean Tower/Recurrence.lean
+PASS   lean -o Tower/Seed.olean Tower/Seed.lean
+PASS   lean -o Tower/SeedGroup.olean Tower/SeedGroup.lean
+PASS   lean -o Tower/SeedIso.olean Tower/SeedIso.lean
+PASS   lean -o Tower/SeedIsoAction.olean Tower/SeedIsoAction.lean
+PASS   lean -o Tower/SeedIsoData.olean Tower/SeedIsoData.lean
+PASS   lean -o Tower/SeedIsoSurj.olean Tower/SeedIsoSurj.lean
+PASS   lean -o Tower/Shears.olean Tower/Shears.lean
+PASS   lean -o Tower/Split.olean Tower/Split.lean
+PASS   lean -o Tower/Stabilizer.olean Tower/Stabilizer.lean
+PASS   lean -o Tower/Start.olean Tower/Start.lean
+PASS   lean -o Tower/StartBase.olean Tower/StartBase.lean
+PASS   lean -o Tower/StartBlock.olean Tower/StartBlock.lean
+PASS   lean -o Tower/Variable.olean Tower/Variable.lean
+PASS   lean -o Tower.olean Tower.lean
+
+PASS   lean Audit.lean
+
+63 library modules compiled. No warnings or errors.
+20 transitive axiom lists checked. See Audit.log for the full output.
+Axioms occurring in these lists (across all declarations)
+  Classical.choice
+  Lean.ofReduceBool
+  Lean.trustCompiler
+  Quot.sound
+  propext
