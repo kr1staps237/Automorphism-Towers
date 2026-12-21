@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+project:
+  name: "A finite group with divergent automorphism tower"
+  authors: ["Kristaps John Balodis"]
+  license: "No license specified"
+  description: >-
+    A metabelian group of order 9,461,760 whose iterated full automorphism
+    groups have orders tending to infinity. This addresses Problem 11.123
+    of the Kourovka Notebook.
+sources:
+  - title: "A finite group with divergent automorphism tower"
+    type: article
+    id: "Divergence.pdf"
+    relationship: formalizes
+status:
+  scope: >-
+    Comparator checks the existence of a finite metabelian starting group
+    of order 9,461,760 with automorphism tower orders tending to infinity.
+    Audit.lean reports axiom dependencies for 20 results.
+  sorry_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Tower.Proof.divergence"
+      file: "Tower/Divergence.lean"
+    - declaration: "divergent_automorphism_tower"
+      file: "Solution.lean"
+      comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: agent
+      prompting_notes: >-
+        AI produced most of the proof, with guidance and suggestions from
+        Kristaps John Balodis.
+    - method: agent
+      framework: "OpenAI Codex"
+      tool_setup: "Lean and Mathlib v4.37.1"
+      prompting_notes: >-
+        The author requested a repository setup with a recent toolchain and
+        Comparator support. Codex adapted the Lean sources and added the
+        challenge and solution. The port replaces bv_decide computations with
+        Boolean proofs checked by the Lean kernel.
+review:
+  status: unchecked
+  notes: >-
+    The author plans to work through the proof in public YouTube livestreams.
+    Review of how the formalization matches the mathematics is pending.

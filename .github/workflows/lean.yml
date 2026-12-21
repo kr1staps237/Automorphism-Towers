@@ -1,0 +1,42 @@
+name: Lean and Comparator
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify the automorphism tower
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Install bubblewrap
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y bubblewrap
+          sudo mkdir -p /run/user
+          bwrap --ro-bind / / --tmpfs /run/user --unshare-all -- /bin/true
+      - name: Install Lean via Elan
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1
+        with:
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+          use-github-cache: "false"
+      - name: Fetch pinned Mathlib dependencies
+        run: lake exe cache get Tower.lean Challenge.lean Solution.lean
+      - name: Check the statement, axioms and proof with Comparator
+        run: lake comparator
+      - name: Build all remaining modules
+        run: lake build
+      - name: Print the statements and axiom dependencies
+        run: lake env lean Audit.lean
