@@ -1,9 +1,10 @@
+import TowerObstruction
 import Tower
 
 /-!
 # The construction, statements and axioms
 
-Run with lake env lean Audit.lean after building Tower.
+Run with lake env lean Audit.lean after lake build.
 -/
 
 open Tower
@@ -83,3 +84,20 @@ set_option pp.funBinderTypes true in
 #print axioms Lag.first_limit
 #print axioms Lag.lag
 #print axioms Lag.continuum
+
+-- Conditional obstruction in Section 4 of the periodicity draft.
+#print FromRestriction.RestrictionInputs
+#check @FromRestriction.no_tower
+#print axioms CoreDisplacement.Eplus_card
+#print axioms CoreDisplacement.mem_core_iff
+#print axioms CoreTower.Comparison.characteristic_tail
+#print axioms CentralLift.cyclic_quotient_of_transfer
+#print axioms CyclicDescent.strict
+#print axioms Exchange.orbit
+#print axioms TowerObstruction.impossible
+#print axioms HighCenter.no_tower
+#print axioms Derivations.card
+#print axioms CoreDisplacement.K_nontrivial
+#print axioms CoreDisplacement.complement_image
+#print axioms KernelCounting.count
+#print axioms FromRestriction.no_tower

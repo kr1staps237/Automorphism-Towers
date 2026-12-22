@@ -1,24 +1,43 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 version: "v0.4"
+
 project:
-  name: "A finite group with divergent automorphism tower"
+  name: "Automorphism towers of finite groups"
   authors: ["Kristaps John Balodis"]
   license: "No license specified"
   description: >-
-    A metabelian group of order 9,461,760 whose iterated full automorphism
-    groups have orders tending to infinity. This addresses Problem 11.123
-    of the Kourovka Notebook.
+    A finite metabelian group of order 9,461,760 has iterated automorphism
+    groups whose orders tend to infinity. A separate conditional theorem
+    excludes certain sequences of finite p-groups in which every center
+    has exponent greater than p.
+
+classification:
+  arxiv: ["math.GR"]
+  msc2020: ["20D45", "20D15"]
+
 sources:
   - title: "A finite group with divergent automorphism tower"
     type: article
     id: "Divergence.pdf"
     relationship: formalizes
+    note: "The divergence theorem addresses Problem 11.123 of the Kourovka Notebook."
+  - title: "Periodic automorphism towers of finite groups"
+    type: "research draft"
+    id: "NoPeriods.pdf"
+    location: "Section 4, especially Theorem 4.3, and the scope statement on page 17"
+    relationship: formalizes
+    note: "Only a conditional version of the argument in Section 4 is formalized."
+
 status:
   scope: >-
-    Comparator checks the existence of a finite metabelian starting group
-    of order 9,461,760 with automorphism tower orders tending to infinity.
-    Audit.lean reports axiom dependencies for 20 results.
+    The divergence proof gives an unconditional existence theorem.
+    The periodicity proof establishes a contradiction for a sequence of
+    finite p-groups with centers of exponent greater than p under explicit
+    hypotheses on rank, a cyclic quotient and crossed maps. The general
+    classification of periodic finite groups remains a paper argument.
+  # The Comparator challenge contains deliberate statement placeholders.
   sorry_count: 0
+  sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
   main_results:
     - declaration: "Tower.Proof.divergence"
@@ -26,12 +45,16 @@ status:
     - declaration: "divergent_automorphism_tower"
       file: "Solution.lean"
       comparator_config: "comparator.json"
+    - declaration: "FromRestriction.no_tower"
+      file: "TowerObstruction.lean"
+      comparator_config: "comparator.json"
+
 automation:
   methods:
     - method: agent
       prompting_notes: >-
-        AI produced most of the proof, with guidance and suggestions from
-        Kristaps John Balodis.
+        AI produced most of the divergence proof, with guidance and
+        suggestions from Kristaps John Balodis.
     - method: agent
       framework: "OpenAI Codex"
       tool_setup: "Lean and Mathlib v4.37.1"
@@ -40,8 +63,25 @@ automation:
         Comparator support. Codex adapted the Lean sources and added the
         challenge and solution. The port replaces bv_decide computations with
         Boolean proofs checked by the Lean kernel.
+    - method: agent
+      framework: "OpenAI Codex"
+      prompting_notes: >-
+        At the author's request, Codex investigated periodicity and developed
+        a Lean proof of the group-theoretic argument in Section 4, leaving
+        the module-theoretic inputs as explicit hypotheses.
+
+fidelity:
+  divergences: >-
+    FromRestriction.no_tower assumes an initial elementary abelian subgroup
+    of maximum rank across the sequence and a map to a cyclic group whose
+    kernel is eventually killed element by element. The count, fixed-space
+    and transfer hypotheses in FromRestriction.RestrictionInputs are also
+    assumed. Sections 5 and 6, including the conclusion for arbitrary finite
+    groups, remain outside this formalization.
+
 review:
   status: unchecked
   notes: >-
-    The author plans to work through the proof in public YouTube livestreams.
-    Review of how the formalization matches the mathematics is pending.
+    The author plans to work through the divergence proof in public YouTube
+    livestreams. Human review of how the formalization matches the mathematics
+    is pending.

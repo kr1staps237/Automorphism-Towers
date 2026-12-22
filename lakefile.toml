@@ -22,3 +22,7 @@ allowNonModules = true
 [[lean_lib]]
 name = "Solution"
 allowNonModules = true
+
+[[lean_lib]]
+name = "TowerObstruction"
+allowNonModules = true

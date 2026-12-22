@@ -1,3 +1,4 @@
+import TowerObstruction
 import Tower.Divergence
 
 theorem divergent_automorphism_tower :
@@ -11,3 +12,6 @@ theorem divergent_automorphism_tower :
   exact ⟨fun m => (G m).obj, fun m => (G m).grp, fun m => (G m).fin,
     Tower.Affine.card_G₀, Tower.Affine.metabelian,
     fun m => ⟨MulEquiv.refl (MulAut (G m).obj)⟩, Tower.Proof.divergence⟩
+
+/- The other Comparator target, FromRestriction.no_tower, is proved
+   directly in TowerObstruction. It has explicit hypotheses. -/
