@@ -1,6 +1,15 @@
 {
   "challenge_module": "Challenge",
   "solution_module": "Solution",
-  "theorem_names": ["divergent_automorphism_tower", "FromRestriction.no_tower"],
-  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+  "theorem_names": [
+    "divergent_automorphism_tower",
+    "FromRestriction.no_tower",
+    "no_nontrivial_finite_periods",
+    "finite_automorphism_cycle"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
 }

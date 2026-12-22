@@ -1,4 +1,4 @@
-import TowerObstruction
+import FinitePeriods
 import Tower
 
 /-!
@@ -101,3 +101,9 @@ set_option pp.funBinderTypes true in
 #print axioms CoreDisplacement.complement_image
 #print axioms KernelCounting.count
 #print axioms FromRestriction.no_tower
+
+-- The full finite-period theorem, in the concrete tower and for arbitrary cycles.
+#check @no_nontrivial_finite_periods
+#check @finite_automorphism_cycle
+#print axioms no_nontrivial_finite_periods
+#print axioms finite_automorphism_cycle

@@ -1,3 +1,4 @@
+import ChallengeTower
 import Mathlib.GroupTheory.Nilpotent
 import Mathlib.Algebra.Group.Action.End
 import Mathlib.SetTheory.Cardinal.NatCard
@@ -192,3 +193,20 @@ theorem no_tower {P : ℕ → Type u} [∀ i, Group (P i)] [∀ i, Finite (P i)]
   sorry
 
 end FromRestriction
+
+/-!
+# Unrestricted finite periods
+
+The tower is specified in ChallengeTower.lean without importing any proofs.
+-/
+
+theorem no_nontrivial_finite_periods
+    (G : Type) [Group G] [Finite G] (n : ℕ) (hn : 0 < n)
+    (hr : Nonempty ((Tower.Iteration.tower G n).obj ≃* G)) :
+    Nonempty (MulAut G ≃* G) := by
+  sorry
+
+theorem finite_automorphism_cycle {P : ℕ → Type*} [∀ i, Group (P i)] [Finite (P 0)]
+    (n : ℕ) (hn : 0 < n) (step : ∀ i < n, Nonempty (MulAut (P i) ≃* P (i+1)))
+    (hr : Nonempty (P n ≃* P 0)) : Nonempty (MulAut (P 0) ≃* P 0) := by
+  sorry

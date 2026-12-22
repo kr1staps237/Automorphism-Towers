@@ -26,3 +26,11 @@ allowNonModules = true
 [[lean_lib]]
 name = "TowerObstruction"
 allowNonModules = true
+
+[[lean_lib]]
+name = "FinitePeriods"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ChallengeTower"
+allowNonModules = true

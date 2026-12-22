@@ -1,4 +1,4 @@
-import TowerObstruction
+import FinitePeriods
 import Tower.Divergence
 
 theorem divergent_automorphism_tower :
@@ -13,5 +13,5 @@ theorem divergent_automorphism_tower :
     Tower.Affine.card_G₀, Tower.Affine.metabelian,
     fun m => ⟨MulEquiv.refl (MulAut (G m).obj)⟩, Tower.Proof.divergence⟩
 
-/- The other Comparator target, FromRestriction.no_tower, is proved
-   directly in TowerObstruction. It has explicit hypotheses. -/
+/- FinitePeriods supplies both unrestricted periodicity theorems
+   and imports the auxiliary obstruction FromRestriction.no_tower. -/

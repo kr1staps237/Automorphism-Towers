@@ -1,27 +1,23 @@
 # Automorphism towers of finite groups
 
-This repository contains two papers with different scopes of formal verification. [Challenge.lean](Challenge.lean) states the two results checked by Comparator. [Solution.lean](Solution.lean) imports the periodicity proof and proves the existence statement for divergence.
+[Challenge.lean](Challenge.lean) specifies the four statements checked by Comparator. [Solution.lean](Solution.lean) assembles the proofs. The full finite-period theorem and its formulation for arbitrary cycles are in [FinitePeriods.lean](FinitePeriods.lean).
 
 | Paper | Comparator declaration | Scope |
 | --- | --- | --- |
-| [A finite group with divergent automorphism tower](Divergence.pdf) | [`divergent_automorphism_tower`](Solution.lean) | Unconditional existence of a finite metabelian example of order 9,461,760 |
-| [Periodic automorphism towers of finite groups](NoPeriods.pdf) | [`FromRestriction.no_tower`](TowerObstruction.lean) | Conditional form of Theorem 4.3, as described on page 17 |
+| [A finite group with divergent automorphism tower](Divergence.pdf) | [`divergent_automorphism_tower`](Solution.lean) | A finite metabelian example of order 9,461,760 |
+| [Periodic automorphism towers of finite groups](NoPeriods.pdf) | [`no_nontrivial_finite_periods`](FinitePeriods.lean#L9168) | Every positive return in the tower of a finite group gives a fixed point |
+| Same paper | [`finite_automorphism_cycle`](FinitePeriods.lean#L9179) | The same result for separately specified groups and isomorphisms, in any universe |
+| Same paper | [`FromRestriction.no_tower`](TowerObstruction.lean#L2651) | An auxiliary conditional obstruction from Section 4 |
 
 See [formalization.yaml](formalization.yaml) for provenance and review status. Human review of the correspondence between the papers and the Lean statements is pending.
 
 ## Periodicity
 
-The [research draft](NoPeriods.pdf) proposes that a finite group isomorphic to any of its positive automorphism iterates is isomorphic to its first iterate. The general claim and the classification of fixed points remain paper arguments.
+Let G be a finite group. Write G₀ = G and Gᵢ₊₁ = Aut(Gᵢ). If Gₙ is isomorphic to G for any n > 0, then Aut(G) is isomorphic to G. Thus a finite group cannot have least period greater than one.
 
-The Lean theorem rules out a sequence of finite *p*-groups in which each successor is the full automorphism group of the previous term and every center has exponent greater than *p*, subject to the following assumptions.
+The [tower definition](Tower/Recurrence.lean#L209) takes the full group of multiplicative automorphisms at every step. [FinitePeriods.lean](FinitePeriods.lean) supplies the local inputs to the earlier conditional obstruction, treats the elementary abelian center case and proves the reduction from arbitrary finite groups. The two final theorems concern periods. The classification of all fixed points in the paper is a separate claim.
 
-1. An elementary abelian subgroup at the initial vertex attains the largest rank in the sequence.
-2. There is a map to a cyclic group whose kernel is eventually killed element by element by the successive inner maps.
-3. The local restriction inequality, fixed-space formula and transfer and lifting statements hold as specified in `FromRestriction.RestrictionInputs`.
-
-Read the last theorem of [Challenge.lean](Challenge.lean) together with the definitions above it. [TowerObstruction.lean](TowerObstruction.lean) proves that these hypotheses lead to a contradiction. The reduction to this setting, the proofs of the three local inputs, the elementary-center case and the reduction from arbitrary finite groups are outside this Lean theorem.
-
-Use the repository's `TowerObstruction.lean` for the current toolchain. The source embedded in the PDF records the original Lean 4.24 version. For the periodicity proof alone, run `lake build TowerObstruction` after fetching the cache as below.
+For the periodicity proof alone, run `lake build FinitePeriods` after fetching the cache as below. The Lean source embedded in the PDF is an earlier version. Use the repository files with the pinned toolchain.
 
 ## Divergence
 
@@ -47,13 +43,13 @@ lake build
 lake env lean Audit.lean
 ```
 
-The first command downloads dependencies and precompiled Mathlib files. Keep the checked-in `lake-manifest.json` for reproducibility. The default build checks the divergence library, the periodicity proof and the solution. [Audit.lean](Audit.lean) prints definitions, statements and axiom dependencies for 20 divergence results and 13 steps of the periodicity argument. The expected axiom list is `[propext, Classical.choice, Quot.sound]`.
+The first command downloads dependencies and precompiled Mathlib files. Keep the checked-in `lake-manifest.json` for reproducibility. The default build checks the divergence library, the periodicity proof and the solution. [Audit.lean](Audit.lean) prints definitions, statements and axiom dependencies for 20 divergence results and 15 results in the periodicity argument. The expected axiom list is `[propext, Classical.choice, Quot.sound]`.
 
-## Checking both statements with Comparator
+## Checking the four statements with Comparator
 
-[Challenge.lean](Challenge.lean) imports only Mathlib. Each of its two statements has a deliberate `sorry` so that it can serve as an independent question. These are the only expected placeholder warnings. The solution does not import the challenge. No proof module needs either placeholder.
+[Challenge.lean](Challenge.lean) and [ChallengeTower.lean](ChallengeTower.lean) depend only on Mathlib. The latter specifies the tower independently of the solution. The former states the four theorems. Each challenge statement uses a deliberate `sorry`. The solution and its dependencies do not import these placeholders.
 
-[comparator.json](comparator.json) names both targets and permits only `propext`, `Classical.choice` and `Quot.sound`. Comparator checks agreement of the formal statements, the transitive axiom dependencies and kernel acceptance. In particular, a successful check of the second statement leaves its explicit hypotheses in force.
+[comparator.json](comparator.json) names all four targets and permits only `propext`, `Classical.choice` and `Quot.sound`. Comparator checks the agreement of each statement with its proof, the transitive axiom dependencies and kernel acceptance.
 
 The [GitHub Actions workflow](.github/workflows/lean.yml) runs on Linux on pushes and pull requests. It starts with a fresh checkout and downloads the trusted Mathlib cache before running Comparator. Windows users can see the result in the repository’s **Actions** tab.
 

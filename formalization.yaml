@@ -7,9 +7,9 @@ project:
   license: "No license specified"
   description: >-
     A finite metabelian group of order 9,461,760 has iterated automorphism
-    groups whose orders tend to infinity. A separate conditional theorem
-    excludes certain sequences of finite p-groups in which every center
-    has exponent greater than p.
+    groups whose orders tend to infinity. For every finite group, a return
+    to the initial isomorphism class after a positive number of steps
+    implies a return after one step.
 
 classification:
   arxiv: ["math.GR"]
@@ -24,17 +24,16 @@ sources:
   - title: "Periodic automorphism towers of finite groups"
     type: "research draft"
     id: "NoPeriods.pdf"
-    location: "Section 4, especially Theorem 4.3, and the scope statement on page 17"
+    location: "Finite-period theorem and the arguments in Sections 2–6"
     relationship: formalizes
-    note: "Only a conditional version of the argument in Section 4 is formalized."
+    note: "FinitePeriods.lean extends the earlier conditional Lean proof embedded in the paper."
 
 status:
   scope: >-
-    The divergence proof gives an unconditional existence theorem.
-    The periodicity proof establishes a contradiction for a sequence of
-    finite p-groups with centers of exponent greater than p under explicit
-    hypotheses on rank, a cyclic quotient and crossed maps. The general
-    classification of periodic finite groups remains a paper argument.
+    The divergence proof gives an unconditional existence theorem. The
+    finite-period proof applies to arbitrary finite groups. It covers
+    the concrete tower and cycles presented by groups and isomorphisms.
+    The classification of fixed points is a separate claim.
   # The Comparator challenge contains deliberate statement placeholders.
   sorry_count: 0
   sorry_in_definitions: 0
@@ -47,6 +46,12 @@ status:
       comparator_config: "comparator.json"
     - declaration: "FromRestriction.no_tower"
       file: "TowerObstruction.lean"
+      comparator_config: "comparator.json"
+    - declaration: "no_nontrivial_finite_periods"
+      file: "FinitePeriods.lean"
+      comparator_config: "comparator.json"
+    - declaration: "finite_automorphism_cycle"
+      file: "FinitePeriods.lean"
       comparator_config: "comparator.json"
 
 automation:
@@ -66,18 +71,18 @@ automation:
     - method: agent
       framework: "OpenAI Codex"
       prompting_notes: >-
-        At the author's request, Codex investigated periodicity and developed
-        a Lean proof of the group-theoretic argument in Section 4, leaving
-        the module-theoretic inputs as explicit hypotheses.
+        At the author's request, Codex formalized the proof that a finite
+        group has no least automorphism period greater than one. The file
+        FinitePeriods.lean supplies the local inputs and global arguments
+        required to apply the earlier conditional theorem.
 
 fidelity:
   divergences: >-
-    FromRestriction.no_tower assumes an initial elementary abelian subgroup
-    of maximum rank across the sequence and a map to a cyclic group whose
-    kernel is eventually killed element by element. The count, fixed-space
-    and transfer hypotheses in FromRestriction.RestrictionInputs are also
-    assumed. Sections 5 and 6, including the conclusion for arbitrary finite
-    groups, remain outside this formalization.
+    FromRestriction.no_tower retains its explicit hypotheses as an
+    intermediate result. The two main periodicity theorems require only
+    finiteness of the initial group and the stated return and iteration
+    conditions. They do not assert the paper's full classification of
+    fixed points.
 
 review:
   status: unchecked
